@@ -1,0 +1,25 @@
+{
+  "name": "julia-green-website",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "import:webflow": "node scripts/import-webflow.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "astro": "^7.5.2",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "cheerio": "^1.2.0",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "purgecss": "^9.1.0"
+  }
+}

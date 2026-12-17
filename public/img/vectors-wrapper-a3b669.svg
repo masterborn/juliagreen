@@ -1,0 +1,16 @@
+<svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_585_2105)">
+<circle cx="24.667" cy="24.6858" r="23.4375" fill="white" stroke="#87D0A1" stroke-width="1.125"/>
+<path d="M32.667 22.6858V17.6858C32.667 16.5812 31.7716 15.6858 30.667 15.6858H17.667C16.5624 15.6858 15.667 16.5812 15.667 17.6858V31.6858C15.667 32.7904 16.5624 33.6858 17.667 33.6858H21.667" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.667 20.6858H28.667" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.667 24.6858H21.667" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.667 28.6858H20.667" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.667 28.6858H24.667" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.667 27.6858V31.6858C24.667 32.7904 25.5624 33.6858 26.667 33.6858H32.667C33.7716 33.6858 34.667 32.7904 34.667 31.6858V27.6858C34.667 26.5812 33.7716 25.6858 32.667 25.6858H26.667C25.5624 25.6858 24.667 26.5812 24.667 27.6858Z" stroke="#009946" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_585_2105">
+<rect width="48" height="48" fill="white" transform="translate(0.666992 0.685791)"/>
+</clipPath>
+</defs>
+</svg>

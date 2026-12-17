@@ -1,0 +1,123 @@
+---
+import '../styles/webflow.css';
+import '../styles/site.css';
+import fontLatin from '@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2?url';
+import { site } from '../data/seo';
+
+interface Props {
+  path: string;
+  title: string;
+  description: string;
+  bodyClass?: string;
+  image?: string;
+  noindex?: boolean;
+}
+const { path, title, description, bodyClass = '', image = site.ogImage, noindex = false } = Astro.props;
+const fullTitle = path === '/' ? title : `${title} | Julia Green Elementary`;
+const canonical = new URL(path, site.url).href.replace(/\/$/, path === '/' ? '/' : '');
+const ogImage = new URL(image, site.url).href;
+const gaId = import.meta.env.PUBLIC_GA_ID;
+const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION;
+
+const jsonLd =
+  path === '/'
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'ElementarySchool',
+            '@id': `${site.url}/#school`,
+            name: 'Julia Green Elementary School',
+            url: `${site.url}/`,
+            telephone: '+1-615-298-8082',
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: '3500 Hobbs Road',
+              addressLocality: 'Nashville',
+              addressRegion: 'TN',
+              postalCode: '37215',
+              addressCountry: 'US',
+            },
+            parentOrganization: { '@type': 'Organization', name: 'Metro Nashville Public Schools', url: 'https://www.mnps.org/' },
+            sameAs: ['https://www.instagram.com/jghornets/', 'https://twitter.com/jghornets'],
+          },
+          {
+            '@type': 'Organization',
+            '@id': `${site.url}/#pto`,
+            name: 'Julia Green Elementary PTO',
+            url: `${site.url}/`,
+            email: 'juliagreenpto@gmail.com',
+            logo: `${site.url}/favicon-big.svg`,
+            sameAs: ['https://www.facebook.com/Julia-Green-PTO-Parents-132812106930059/'],
+          },
+          { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: 'Julia Green Elementary', publisher: { '@id': `${site.url}/#pto` } },
+        ],
+      }
+    : null;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      !(function (o, c) {
+        var n = c.documentElement, t = ' w-mod-';
+        n.className += t + 'js';
+        ('ontouchstart' in o || (o.DocumentTouch && c instanceof DocumentTouch)) && (n.className += t + 'touch');
+      })(window, document);
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Julia Green Elementary" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@jghornets" />
+    {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {
+      gaId && (
+        <script is:inline define:vars={{ gaId }}>
+          // GA4, loaded on first interaction (or when the browser is idle) so it never competes
+          // with page rendering. Pageviews are still recorded for every visit.
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag('js', new Date());
+          gtag('config', gaId);
+          var loaded = false;
+          function load() {
+            if (loaded) return; loaded = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+            document.head.appendChild(s);
+          }
+          ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+            addEventListener(e, load, { once: true, passive: true });
+          });
+          addEventListener('load', function () {
+            setTimeout(function () { ('requestIdleCallback' in window ? requestIdleCallback : setTimeout)(load, 4000); }, 3500);
+          });
+        </script>
+      )
+    }
+  </head>
+  <body class={bodyClass}>
+    <slot />
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>
