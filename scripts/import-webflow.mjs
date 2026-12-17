@@ -94,7 +94,11 @@ async function processAsset(url) {
       buf = Buffer.from(s);
     }
     fs.writeFileSync(path.join(PUB, file), buf);
-    return { kind: 'file', file };
+    let dims = null;
+    if (ext === '.svg') {
+      try { const m = await sharp(buf).metadata(); dims = { width: m.width, height: m.height }; } catch {}
+    }
+    return { kind: 'file', file, ...dims };
   })();
   processed.set(url, p);
   return p;
@@ -127,7 +131,15 @@ async function rewriteImages($, scope) {
     const url = origUrl(srcAttr);
     let a;
     try { a = await processAsset(url); } catch { a = await processAsset(srcAttr); }
-    if (a.kind !== 'raster') { $el.attr('src', a.file); $el.removeAttr('srcset'); continue; }
+    // Reserve space for images Webflow left unsized (no CLS). aspect-ratio alone doesn't change the
+    // rendered size: width still comes from CSS or the intrinsic size, height follows the same ratio.
+    const reserve = (w, h) => {
+      if (!$el.attr('width') && !$el.attr('height') && w && h && !/aspect-ratio/.test($el.attr('style') || '')) {
+        $el.attr('style', `${$el.attr('style') ? $el.attr('style') + ';' : ''}aspect-ratio:auto ${w}/${h}`);
+      }
+    };
+    if (a.kind !== 'raster') { $el.attr('src', a.file); $el.removeAttr('srcset'); reserve(a.width, a.height); continue; }
+    reserve(a.width, a.height);
     $el.attr('src', a.file);
     if ($el.attr('srcset')) {
       // Same width descriptors as Webflow -> same intrinsic size resolution.
@@ -216,7 +228,18 @@ const ICON_LABELS = [
   [/twitter\.com|x\.com/, 'Julia Green on X (Twitter)'],
   [/masterborn\.com/, 'MasterBorn'],
 ];
-const VAGUE = /^(read more|learn more|more|click here|here|see more|details)$/i;
+const VAGUE = /^(read more|learn more|more|click here|here|see more|details|link|this)$/i;
+function describe(href) {
+  if (href.startsWith('/files/')) return `(${decodeURIComponent(href.slice(7)).replace(/\.pdf$/i, '').replace(/[-_]+/g, ' ')} PDF)`;
+  if (href.startsWith('/') && sourceTitles[href.split('#')[0]]) return `about ${sourceTitles[href.split('#')[0]]}`;
+  if (/youtube\.com|youtu\.be/.test(href)) return '(video on YouTube)';
+  if (/jotform\.com/.test(href)) return `(${/sponsor/.test(href) ? 'sponsorship ' : ''}form)`;
+  if (/mealviewer/.test(href)) return '(lunch menu)';
+  if (/e2ma\.net/.test(href)) return '(newsletter sign-up)';
+  if (/find_my_bus_stop/.test(href)) return '(find my bus stop)';
+  if (/juliagreen\.org\/?$/.test(href)) return '(Julia Green home page)';
+  try { return `(${new URL(href).hostname.replace(/^www\./, '')})`; } catch { return null; }
+}
 
 function a11y($) {
   $('a').each((_, el) => {
@@ -227,19 +250,39 @@ function a11y($) {
       const alt = $a.find('img[alt]').toArray().map((i) => $(i).attr('alt')).find(Boolean);
       if (alt) return;
       let label = ICON_LABELS.find(([re]) => re.test(href))?.[1];
+      if (!label && href.startsWith('mailto:')) label = `Email ${href.slice(7)}`;
+      if (!label && href.startsWith('tel:')) label = `Call ${href.slice(4)}`;
+      if (!label && /^https?:/.test(href) && $a.find('img').length) label = new URL(href).hostname.replace(/^www\./, '');
+      if (!label && !$a.find('img').length) {
+        // empty, zero-size anchors left over in the Webflow markup: hide them from assistive tech
+        $a.attr('aria-hidden', 'true').attr('tabindex', '-1');
+        return;
+      }
       if (!label && $a.hasClass('w-nav-brand')) label = 'Julia Green Elementary home';
       if (!label && href.startsWith('/')) label = sourceTitles[href.split('#')[0]] || null;
       if (label) $a.attr('aria-label', label);
-    } else if (VAGUE.test(text) && href.startsWith('/') && sourceTitles[href]) {
+    } else if ((VAGUE.test(text) || /^https?:\/\//.test(text)) && describe(href)) {
       // keeps the visible label, gives search engines and screen readers the destination
       const target = $a.find('div,span').filter((_, e) => $(e).children().length === 0 && $(e).text().trim()).last();
-      (target.length ? target : $a).append(`<span class="sr-only"> about ${sourceTitles[href]}</span>`);
+      (target.length ? target : $a).append(`<span class="sr-only"> ${describe(href)}</span>`);
     }
   });
   // External links opened in a new tab: no window.opener (Webflow omitted rel)
   $('a[target="_blank"]').each((_, el) => {
     if (!$(el).attr('rel')) $(el).attr('rel', 'noopener');
   });
+}
+
+// Hero sections painted with a CSS background: preload that image (it's the LCP element).
+function heroBackground($) {
+  const first = $('body > section, body > div').filter((_, e) => !$(e).is('.w-nav')).first();
+  for (const cls of (first.attr('class') || '').split(/\s+/).filter(Boolean)) {
+    const re = new RegExp(`(?:^|[}\\s,])\\.${cls.replace(/[-]/g, '\\-')}\\s*\\{([^}]*)\\}`, 'm');
+    const m = css.match(re);
+    const u = m && [...m[1].matchAll(/url\(["']?(\/img\/[^"')]+)/g)].pop();
+    if (u) return u[1];
+  }
+  return null;
 }
 
 function loadingHints($) {
@@ -273,6 +316,7 @@ for (const f of pages) {
   await rewriteImages($, 'body');
   a11y($);
   loadingHints($);
+  const heroBg = heroBackground($);
 
   // nav
   const nav = $('.w-nav.navigation').first();
@@ -309,7 +353,7 @@ import { pages } from '../data/seo';
 const path = '${route}';
 const seo = pages[path];
 ---
-<Base path={path} title={seo.title} description={seo.description} bodyClass="${bodyClass}">
+<Base path={path} title={seo.title} description={seo.description} bodyClass="${bodyClass}"${heroBg ? ` preloadImage="${heroBg}"` : ''}>
 ${body.trim()}
 </Base>
 `;

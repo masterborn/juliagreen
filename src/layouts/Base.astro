@@ -11,8 +11,10 @@ interface Props {
   bodyClass?: string;
   image?: string;
   noindex?: boolean;
+  /** LCP image painted by CSS (hero background) */
+  preloadImage?: string;
 }
-const { path, title, description, bodyClass = '', image = site.ogImage, noindex = false } = Astro.props;
+const { path, title, description, bodyClass = '', image = site.ogImage, noindex = false, preloadImage } = Astro.props;
 const fullTitle = path === '/' ? title : `${title} | Julia Green Elementary`;
 const canonical = new URL(path, site.url).href.replace(/\/$/, path === '/' ? '/' : '');
 const ogImage = new URL(image, site.url).href;
@@ -64,6 +66,7 @@ const jsonLd =
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
+    {preloadImage && <link rel="preload" href={preloadImage} as="image" fetchpriority="high" />}
     <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>
       !(function (o, c) {
