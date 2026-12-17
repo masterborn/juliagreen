@@ -65,14 +65,17 @@ async function processAsset(url) {
     const name = baseName(url);
     const src = await download(url);
     if (RASTER.test(ext) && ext !== '.gif') {
+      // honour EXIF orientation (phone photos), like browsers do with the original JPG
       const meta = await sharp(src).metadata();
+      const rotated = (meta.orientation || 1) >= 5;
+      if (rotated) [meta.width, meta.height] = [meta.height, meta.width];
       const W = meta.width;
       const variants = {};
       const out = async (w) => {
         const file = `/img/${name}${w === W ? '' : `-${w}`}.webp`;
         const dest = path.join(PUB, file);
         if (!fs.existsSync(dest)) {
-          await sharp(src).resize({ width: w, withoutEnlargement: true })
+          await sharp(src).rotate().resize({ width: w, withoutEnlargement: true })
             .webp({ quality: 82, effort: 6, smartSubsample: true }).toFile(dest);
         }
         variants[w] = file;
@@ -110,7 +113,11 @@ fs.writeFileSync(path.join(ROOT, 'src/styles/webflow.css'), css);
 const cssBgImages = [...processed.values()];
 
 // ---------- HTML helpers ----------
-const esc = (s) => s.replace(/[{}]/g, (c) => (c === '{' ? '&#123;' : '&#125;'));
+// Escape braces, and pin whitespace-only text nodes as expressions: Astro drops them otherwise
+// (e.g. the space in "Made with ❤ by").
+const esc = (s) =>
+  s.replace(/[{}]/g, (c) => (c === '{' ? '&#123;' : '&#125;'))
+    .replace(/>(\s+)</g, (_m, ws) => `>{${JSON.stringify(ws)}}<`);
 
 async function rewriteImages($, scope) {
   for (const el of $(scope).find('img').toArray()) {
@@ -125,21 +132,8 @@ async function rewriteImages($, scope) {
     if ($el.attr('srcset')) {
       // Same width descriptors as Webflow -> same intrinsic size resolution.
       $el.attr('srcset', Object.entries(a.variants).map(([w, f]) => `${f} ${w}w`).join(', '));
-    } else if ($el.attr('width') && !$el.attr('height')) {
-      const w = parseInt($el.attr('width'), 10);
-      if (w && w * 2 < a.width) {
-        // density srcset keeps intrinsic width == width attr
-        const mk = async (tw) => {
-          const file = `/img/${baseName(url)}-${tw}.webp`;
-          const dest = path.join(PUB, file);
-          if (!fs.existsSync(dest)) await sharp(a.src).resize({ width: tw }).webp({ quality: 82, effort: 6 }).toFile(dest);
-          return file;
-        };
-        const f1 = await mk(w), f2 = await mk(w * 2);
-        $el.attr('src', f1);
-        $el.attr('srcset', `${f1} 1x, ${f2} 2x`);
-      }
     }
+    // (no density srcset for width-only images: CSS often renders them larger than the width attr)
     // explicit intrinsic dimensions -> no CLS (css `img{height:auto}` keeps rendering identical)
     if (!$el.attr('width') && !$el.attr('height')) {
       // leave as-is: adding width would change how the browser resolves natural size
@@ -169,7 +163,9 @@ async function clean($, scope) {
     const poster = q.get('image') || '';
     $el.attr('data-video', vimeoId);
     $el.attr('data-poster-remote', poster);
-    $el.attr('data-title', iframe.attr('title') || 'Video');
+    const t = (iframe.attr('title') || 'Video').trim();
+    const half = t.slice(0, t.length / 2);
+    $el.attr('data-title', t.length % 2 === 0 && half + half === t ? half : t);
     iframe.remove();
   });
   for (const el of $(scope).find('.w-video[data-video]').toArray()) {
@@ -205,6 +201,63 @@ const a = (href: string) => (href === path ? 'page' : undefined);
 ---
 `;
 
+// ---------- accessibility / performance touches (invisible) ----------
+const sourceTitles = Object.fromEntries(
+  fs.readdirSync(SRC).filter((f) => f.endsWith('.html')).map((f) => {
+    const t = (fs.readFileSync(path.join(SRC, f), 'utf8').match(/<title>(.*?)<\/title>/) || [])[1] || '';
+    return ['/' + (f === 'index.html' ? '' : f.replace(/\.html$/, '')), t];
+  }),
+);
+sourceTitles['/'] = 'Julia Green Elementary';
+sourceTitles['/enrollment-process'] = 'Enrollment Process';
+const ICON_LABELS = [
+  [/facebook\.com/, 'Julia Green PTO on Facebook'],
+  [/instagram\.com/, 'Julia Green on Instagram'],
+  [/twitter\.com|x\.com/, 'Julia Green on X (Twitter)'],
+  [/masterborn\.com/, 'MasterBorn'],
+];
+const VAGUE = /^(read more|learn more|more|click here|here|see more|details)$/i;
+
+function a11y($) {
+  $('a').each((_, el) => {
+    const $a = $(el);
+    const href = $a.attr('href') || '';
+    const text = $a.text().replace(/\s+/g, ' ').trim();
+    if (!text && !$a.attr('aria-label')) {
+      const alt = $a.find('img[alt]').toArray().map((i) => $(i).attr('alt')).find(Boolean);
+      if (alt) return;
+      let label = ICON_LABELS.find(([re]) => re.test(href))?.[1];
+      if (!label && $a.hasClass('w-nav-brand')) label = 'Julia Green Elementary home';
+      if (!label && href.startsWith('/')) label = sourceTitles[href.split('#')[0]] || null;
+      if (label) $a.attr('aria-label', label);
+    } else if (VAGUE.test(text) && href.startsWith('/') && sourceTitles[href]) {
+      // keeps the visible label, gives search engines and screen readers the destination
+      const target = $a.find('div,span').filter((_, e) => $(e).children().length === 0 && $(e).text().trim()).last();
+      (target.length ? target : $a).append(`<span class="sr-only"> about ${sourceTitles[href]}</span>`);
+    }
+  });
+  // External links opened in a new tab: no window.opener (Webflow omitted rel)
+  $('a[target="_blank"]').each((_, el) => {
+    if (!$(el).attr('rel')) $(el).attr('rel', 'noopener');
+  });
+}
+
+function loadingHints($) {
+  // Images in the nav and in the first section are above the fold: load them eagerly.
+  $('.w-nav img').attr('loading', 'eager');
+  const first = $('body > section, body > div').filter((_, e) => !$(e).is('.w-nav')).first();
+  const imgs = first.find('img').not('.w-nav img');
+  imgs.attr('loading', 'eager');
+  // The largest hero image gets fetchpriority=high (likely LCP)
+  let best = null;
+  let bestScore = 0;
+  imgs.each((_, el) => {
+    const sc = /\s(\d+)w/.test($(el).attr('srcset') || '') ? 2 : parseInt($(el).attr('width') || '0', 10) > 200 ? 1 : 0;
+    if (sc > bestScore) { best = el; bestScore = sc; }
+  });
+  if (best) $(best).attr('fetchpriority', 'high');
+}
+
 // ---------- pages ----------
 const pages = fs.readdirSync(SRC).filter((f) => f.endsWith('.html'));
 const navVariants = new Map(); // normalized html -> component name
@@ -218,6 +271,8 @@ for (const f of pages) {
   const route = '/' + slug;
   await clean($, 'body');
   await rewriteImages($, 'body');
+  a11y($);
+  loadingHints($);
 
   // nav
   const nav = $('.w-nav.navigation').first();
@@ -231,6 +286,14 @@ for (const f of pages) {
     footerTpl ??= templatize($.html(footer));
     footer.replaceWith('<!--COMP:Footer-->');
   }
+
+  // <main> landmark around everything but a top-level nav and the footer (body is display:block,
+  // so this changes nothing visually; margins collapse through it the same way)
+  const main = $('<main></main>');
+  const kids = $('body').contents().toArray();
+  const inside = kids.filter((n) => !(n.type === 'comment' && /^COMP:/.test(n.data)) && !(n.type === 'tag' && n.name === 'script'));
+  $(inside[0]).before(main);
+  main.append(inside);
 
   const title = $('title').text();
   const bodyClass = $('body').attr('class') || '';

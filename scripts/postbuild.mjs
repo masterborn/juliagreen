@@ -14,7 +14,7 @@ const jsFiles = walk(DIST).filter((f) => f.endsWith('.js'));
 const safelist = {
   standard: ['w--open', 'w--current', 'w--tab-active', 'w-nav-overlay', 'is-open', 'w-mod-js', 'w-mod-touch', 'video-facade'],
   deep: [/w-nav-overlay/, /data-nav-menu-open/],
-  greedy: [/w--open/, /w--current/, /w--tab-active/, /data-nav-menu-open/, /is-open/, /w-mod-touch/, /aria-/],
+  greedy: [/w--nav-/, /w--open/, /w--current/, /w--tab-active/, /data-nav-menu-open/, /is-open/, /w-mod-touch/, /aria-/],
 };
 
 let before = 0;

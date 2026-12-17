@@ -34,7 +34,8 @@ document.querySelectorAll<HTMLElement>('.w-dropdown').forEach((el, i) => {
   toggle.setAttribute('aria-expanded', 'false');
   toggle.setAttribute('aria-controls', list.id);
   const hoverable = () => el.dataset.hover === 'true' && canHover.matches && !el.closest('[data-nav-menu-open]');
-  el.addEventListener('mouseenter', () => hoverable() && setDropdown(d, true));
+  // Webflow listens on the toggle, so hovering an empty dropdown's area opens nothing
+  toggle.addEventListener('mouseenter', () => hoverable() && setDropdown(d, true));
   el.addEventListener('mouseleave', () => hoverable() && setDropdown(d, false));
   toggle.addEventListener('click', (e) => {
     e.preventDefault();
@@ -44,7 +45,20 @@ document.querySelectorAll<HTMLElement>('.w-dropdown').forEach((el, i) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
       setDropdown(d, !d.open);
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setDropdown(d, true);
+      list.querySelector<HTMLElement>('a')?.focus();
     }
+  });
+  list.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    const items = [...list.querySelectorAll<HTMLElement>('a')];
+    const i = items.indexOf(document.activeElement as HTMLElement);
+    const n = i + (e.key === 'ArrowDown' ? 1 : -1);
+    if (n < 0) toggle.focus();
+    else items[Math.min(n, items.length - 1)]?.focus();
   });
 });
 document.addEventListener('click', (e) => {
@@ -76,13 +90,28 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
   button.setAttribute('aria-label', 'menu');
   button.setAttribute('aria-expanded', 'false');
 
+  // Webflow marks every item inside the open menu so its CSS stacks them vertically
+  const markOpen = (on: boolean) => {
+    menu.querySelectorAll('.w-nav-link').forEach((e) => e.classList.toggle('w--nav-link-open', on));
+    menu.querySelectorAll('.w-dropdown').forEach((e) => e.classList.toggle('w--nav-dropdown-open', on));
+    menu.querySelectorAll('.w-dropdown-toggle').forEach((e) => e.classList.toggle('w--nav-dropdown-toggle-open', on));
+    menu.querySelectorAll('.w-dropdown-list').forEach((e) => e.classList.toggle('w--nav-dropdown-list-open', on));
+  };
+  // Webflow slides the menu in from above the nav content, not just its own height
+  const travel = () => {
+    const cs = getComputedStyle(nav);
+    return nav.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) + menu.offsetHeight;
+  };
   const show = () => {
     open = true;
     overlay.appendChild(menu);
     menu.setAttribute('data-nav-menu-open', '');
+    markOpen(true);
     overlay.style.display = 'block';
-    const h = menu.offsetHeight;
-    overlay.style.height = nav.dataset.docHeight ? `${document.documentElement.scrollHeight}px` : `${h}px`;
+    const h = travel();
+    overlay.style.height = nav.dataset.docHeight
+      ? `${document.documentElement.scrollHeight - nav.offsetHeight}px`
+      : `${menu.offsetHeight}px`;
     button.classList.add('w--open');
     button.setAttribute('aria-expanded', 'true');
     anim?.cancel();
@@ -99,13 +128,14 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
     dropdowns.forEach((d) => menu.contains(d.el) && setDropdown(d, false));
     const done = () => {
       menu.removeAttribute('data-nav-menu-open');
+      markOpen(false);
       home.insertBefore(menu, marker);
       overlay.style.display = 'none';
       overlay.style.height = '';
     };
     anim?.cancel();
     if (instant) return done();
-    anim = menu.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${-menu.offsetHeight}px)` }], {
+    anim = menu.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${-travel()}px)` }], {
       duration: dur(duration),
       easing: nav.dataset.easing2 || EASE,
     });
@@ -174,6 +204,10 @@ document.querySelectorAll<HTMLElement>('.w-tabs').forEach((tabs, ti) => {
       select(l);
     });
     l.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        return select(l);
+      }
       const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
       if (!d) return;
       const n = links[(i + d + links.length) % links.length];

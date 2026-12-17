@@ -11,6 +11,7 @@ export default defineConfig({
     // scripts/postbuild.mjs purges the Webflow stylesheet per page and inlines it
     inlineStylesheets: 'never',
   },
-  compressHTML: true,
+  // Webflow markup is already minified and relies on single-space text nodes (e.g. "Made with ❤ by")
+  compressHTML: false,
   integrations: [sitemap()],
 });

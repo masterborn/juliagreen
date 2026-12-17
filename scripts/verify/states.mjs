@@ -24,8 +24,8 @@ const cases = [
   { name: 'accordion-close', route: '/contact', width: 1440, act: async (p) => { const t = p.locator('.faq_accordin-item-trigger').first(); await t.scrollIntoViewIfNeeded(); await t.click(); await p.waitForTimeout(700); await t.click(); } },
   { name: 'tabs', route: '/academics', width: 1440, act: async (p) => { const t = p.locator('.w-tab-link').nth(1); await t.scrollIntoViewIfNeeded(); await t.click(); } },
   { name: 'tabs-teachers', route: '/teachers', width: 1440, act: async (p) => { const t = p.locator('.w-tab-link').nth(3); await t.scrollIntoViewIfNeeded(); await t.click(); } },
-  { name: 'slider-next', route: '/academics', width: 1440, act: async (p) => { const t = p.locator('.w-slider-arrow-right'); await t.scrollIntoViewIfNeeded(); await t.click(); } },
-  { name: 'slider-wrap', route: '/academics', width: 1440, act: async (p) => { const t = p.locator('.w-slider-arrow-left'); await t.scrollIntoViewIfNeeded(); await t.click(); } },
+  { name: 'slider-next', route: '/academics', width: 1440, act: async (p) => { await p.click('.w-tab-link[data-w-tab="Library"]'); await p.waitForTimeout(600); const t = p.locator('.w-slider-arrow-right'); await t.scrollIntoViewIfNeeded(); await t.click(); } },
+  { name: 'slider-wrap', route: '/academics', width: 1440, act: async (p) => { await p.click('.w-tab-link[data-w-tab="Library"]'); await p.waitForTimeout(600); const t = p.locator('.w-slider-arrow-left'); await t.scrollIntoViewIfNeeded(); await t.click(); } },
 ];
 
 async function shoot(browser, base, c) {

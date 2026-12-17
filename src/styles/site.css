@@ -39,7 +39,7 @@
 }
 
 /* Images that only had a width in Webflow got a height attribute (no CLS); keep them aspect-driven. */
-img[data-auto-h] {
+:where(img[data-auto-h]) {
   height: auto;
 }
 
@@ -100,4 +100,16 @@ img[data-auto-h] {
   html {
     scroll-behavior: auto !important;
   }
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
 }
