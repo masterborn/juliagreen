@@ -1,4 +1,4 @@
-// After `astro build`: the Webflow stylesheet is ~300 KB, of which each page uses a small part.
+// After `astro build`: base.css is large and each page uses a small part of it.
 // Purge it per page against that page's HTML and inline the result, so every page renders
 // from a single HTML response (no render-blocking CSS request).
 import fs from 'node:fs';
@@ -12,9 +12,9 @@ const jsFiles = walk(DIST).filter((f) => f.endsWith('.js'));
 
 // Classes/attributes added at runtime by src/scripts/site.ts
 const safelist = {
-  standard: ['w--open', 'w--current', 'w--tab-active', 'w-nav-overlay', 'is-open', 'w-mod-js', 'w-mod-touch', 'video-facade'],
-  deep: [/w-nav-overlay/, /data-nav-menu-open/],
-  greedy: [/w--nav-/, /w--open/, /w--current/, /w--tab-active/, /data-nav-menu-open/, /is-open/, /w-mod-touch/, /aria-/],
+  standard: ['is-open', 'is-current', 'is-tab-active', 'ui-nav-overlay', 'is-expanded', 'ui-mod-js', 'ui-mod-touch', 'video-facade'],
+  deep: [/ui-nav-overlay/, /data-nav-menu-open/],
+  greedy: [/is-nav-/, /is-open/, /is-current/, /is-tab-active/, /data-nav-menu-open/, /is-expanded/, /ui-mod-touch/, /aria-/],
 };
 
 let before = 0;

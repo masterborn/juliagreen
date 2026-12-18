@@ -1,5 +1,5 @@
-// Replaces jQuery + webflow.js (~250 KB) with the handful of behaviours this site actually uses:
-// collapsible nav, hover dropdowns, tabs, the FAQ accordion (Webflow IX2 "accordin open/close"),
+// All interactive behaviour of the site, no dependencies:
+// collapsible nav, hover dropdowns, tabs, the FAQ accordion,
 // the academics slider and click-to-play video embeds.
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -15,26 +15,26 @@ const dropdowns: Dd[] = [];
 function setDropdown(d: Dd, open: boolean) {
   if (d.open === open) return;
   d.open = open;
-  d.el.classList.toggle('w--open', open);
-  d.toggle.classList.toggle('w--open', open);
-  d.list.classList.toggle('w--open', open);
+  d.el.classList.toggle('is-open', open);
+  d.toggle.classList.toggle('is-open', open);
+  d.list.classList.toggle('is-open', open);
   d.toggle.setAttribute('aria-expanded', String(open));
   if (open) dropdowns.forEach((o) => o !== d && setDropdown(o, false));
 }
-document.querySelectorAll<HTMLElement>('.w-dropdown').forEach((el, i) => {
-  const toggle = el.querySelector<HTMLElement>('.w-dropdown-toggle');
-  const list = el.querySelector<HTMLElement>('.w-dropdown-list');
+document.querySelectorAll<HTMLElement>('.ui-dropdown').forEach((el, i) => {
+  const toggle = el.querySelector<HTMLElement>('.ui-dropdown-toggle');
+  const list = el.querySelector<HTMLElement>('.ui-dropdown-list');
   if (!toggle || !list) return;
   const d: Dd = { el, toggle, list, open: false };
   dropdowns.push(d);
-  list.id ||= `w-dropdown-list-${i}`;
+  list.id ||= `ui-dropdown-list-${i}`;
   toggle.setAttribute('role', 'button');
   toggle.setAttribute('tabindex', '0');
   toggle.setAttribute('aria-haspopup', 'menu');
   toggle.setAttribute('aria-expanded', 'false');
   toggle.setAttribute('aria-controls', list.id);
   const hoverable = () => el.dataset.hover === 'true' && canHover.matches && !el.closest('[data-nav-menu-open]');
-  // Webflow listens on the toggle, so hovering an empty dropdown's area opens nothing
+  // listen on the toggle, so hovering an empty dropdown's area opens nothing
   toggle.addEventListener('mouseenter', () => hoverable() && setDropdown(d, true));
   el.addEventListener('mouseleave', () => hoverable() && setDropdown(d, false));
   toggle.addEventListener('click', (e) => {
@@ -69,16 +69,15 @@ document.addEventListener('keydown', (e) => {
 });
 
 /* ---------------- Nav (data-collapse="medium", data-animation="default") ---------------- */
-document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
-  const button = nav.querySelector<HTMLElement>('.w-nav-button');
-  const menu = nav.querySelector<HTMLElement>('.w-nav-menu');
+document.querySelectorAll<HTMLElement>('.ui-nav').forEach((nav) => {
+  const button = nav.querySelector<HTMLElement>('.ui-nav-button');
+  const menu = nav.querySelector<HTMLElement>('.ui-nav-menu');
   if (!button || !menu) return;
   const home = menu.parentElement!;
   const marker = document.createComment('nav-menu');
   home.insertBefore(marker, menu);
   const overlay = document.createElement('div');
-  overlay.className = 'w-nav-overlay';
-  overlay.setAttribute('data-wf-ignore', '');
+  overlay.className = 'ui-nav-overlay';
   nav.appendChild(overlay);
   const duration = Number(nav.dataset.duration || 400);
   const collapse = matchMedia('(max-width: 991px)');
@@ -90,14 +89,14 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
   button.setAttribute('aria-label', 'menu');
   button.setAttribute('aria-expanded', 'false');
 
-  // Webflow marks every item inside the open menu so its CSS stacks them vertically
+  // mark every item inside the open menu so the CSS stacks them vertically
   const markOpen = (on: boolean) => {
-    menu.querySelectorAll('.w-nav-link').forEach((e) => e.classList.toggle('w--nav-link-open', on));
-    menu.querySelectorAll('.w-dropdown').forEach((e) => e.classList.toggle('w--nav-dropdown-open', on));
-    menu.querySelectorAll('.w-dropdown-toggle').forEach((e) => e.classList.toggle('w--nav-dropdown-toggle-open', on));
-    menu.querySelectorAll('.w-dropdown-list').forEach((e) => e.classList.toggle('w--nav-dropdown-list-open', on));
+    menu.querySelectorAll('.ui-nav-link').forEach((e) => e.classList.toggle('is-nav-link-open', on));
+    menu.querySelectorAll('.ui-dropdown').forEach((e) => e.classList.toggle('is-nav-dropdown-open', on));
+    menu.querySelectorAll('.ui-dropdown-toggle').forEach((e) => e.classList.toggle('is-nav-dropdown-toggle-open', on));
+    menu.querySelectorAll('.ui-dropdown-list').forEach((e) => e.classList.toggle('is-nav-dropdown-list-open', on));
   };
-  // Webflow slides the menu in from above the nav content, not just its own height
+  // the menu slides in from above the nav content, not just its own height
   const travel = () => {
     const cs = getComputedStyle(nav);
     return nav.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) + menu.offsetHeight;
@@ -112,7 +111,7 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
     overlay.style.height = nav.dataset.docHeight
       ? `${document.documentElement.scrollHeight - nav.offsetHeight}px`
       : `${menu.offsetHeight}px`;
-    button.classList.add('w--open');
+    button.classList.add('is-open');
     button.setAttribute('aria-expanded', 'true');
     anim?.cancel();
     anim = menu.animate([{ transform: `translateY(${-h}px)` }, { transform: 'translateY(0)' }], {
@@ -123,7 +122,7 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
   const hide = (instant = false) => {
     if (!open) return;
     open = false;
-    button.classList.remove('w--open');
+    button.classList.remove('is-open');
     button.setAttribute('aria-expanded', 'false');
     dropdowns.forEach((d) => menu.contains(d.el) && setDropdown(d, false));
     const done = () => {
@@ -155,36 +154,36 @@ document.querySelectorAll<HTMLElement>('.w-nav').forEach((nav) => {
 });
 
 /* ---------------- Tabs ---------------- */
-document.querySelectorAll<HTMLElement>('.w-tabs').forEach((tabs, ti) => {
-  const links = [...tabs.querySelectorAll<HTMLElement>(':scope > .w-tab-menu > .w-tab-link')];
-  const panes = [...tabs.querySelectorAll<HTMLElement>(':scope > .w-tab-content > .w-tab-pane')];
+document.querySelectorAll<HTMLElement>('.ui-tabs').forEach((tabs, ti) => {
+  const links = [...tabs.querySelectorAll<HTMLElement>(':scope > .ui-tab-menu > .ui-tab-link')];
+  const panes = [...tabs.querySelectorAll<HTMLElement>(':scope > .ui-tab-content > .ui-tab-pane')];
   const inMs = Number(tabs.dataset.durationIn || 300);
   const outMs = Number(tabs.dataset.durationOut || 100);
   const easing = tabs.dataset.easing || EASE;
-  tabs.querySelector('.w-tab-menu')?.setAttribute('role', 'tablist');
+  tabs.querySelector('.ui-tab-menu')?.setAttribute('role', 'tablist');
   links.forEach((l, i) => {
-    const pane = panes.find((p) => p.dataset.wTab === l.dataset.wTab);
+    const pane = panes.find((p) => p.dataset.tab === l.dataset.tab);
     l.setAttribute('role', 'tab');
-    l.id ||= `w-tabs-${ti}-tab-${i}`;
+    l.id ||= `ui-tabs-${ti}-tab-${i}`;
     if (pane) {
-      pane.id ||= `w-tabs-${ti}-pane-${i}`;
+      pane.id ||= `ui-tabs-${ti}-pane-${i}`;
       l.setAttribute('aria-controls', pane.id);
       pane.setAttribute('role', 'tabpanel');
       pane.setAttribute('aria-labelledby', l.id);
     }
-    const sel = l.classList.contains('w--current');
+    const sel = l.classList.contains('is-current');
     l.setAttribute('aria-selected', String(sel));
     l.setAttribute('tabindex', sel ? '0' : '-1');
   });
   let busy: Promise<void> = Promise.resolve();
   const select = (link: HTMLElement) => {
-    const name = link.dataset.wTab;
-    const cur = panes.find((p) => p.classList.contains('w--tab-active'));
-    const next = panes.find((p) => p.dataset.wTab === name);
+    const name = link.dataset.tab;
+    const cur = panes.find((p) => p.classList.contains('is-tab-active'));
+    const next = panes.find((p) => p.dataset.tab === name);
     if (!next || next === cur) return;
     links.forEach((l) => {
       const on = l === link;
-      l.classList.toggle('w--current', on);
+      l.classList.toggle('is-current', on);
       l.setAttribute('aria-selected', String(on));
       l.setAttribute('tabindex', on ? '0' : '-1');
     });
@@ -192,9 +191,9 @@ document.querySelectorAll<HTMLElement>('.w-tabs').forEach((tabs, ti) => {
     busy = busy.then(async () => {
       if (cur) {
         await cur.animate([{ opacity: 1 }, { opacity: 0 }], { duration: dur(outMs), easing }).finished;
-        cur.classList.remove('w--tab-active');
+        cur.classList.remove('is-tab-active');
       }
-      next.classList.add('w--tab-active');
+      next.classList.add('is-tab-active');
       await next.animate([{ opacity: 0 }, { opacity: 1 }], { duration: dur(inMs), easing }).finished;
     });
   };
@@ -217,9 +216,8 @@ document.querySelectorAll<HTMLElement>('.w-tabs').forEach((tabs, ti) => {
   });
 });
 
-/* ---------------- FAQ accordion (IX2 a-3 / a-4) ---------------- */
-// Initial state (height 0, light-green button, plus icon) lives in CSS to avoid the flash
-// Webflow had while IX2 booted.
+/* ---------------- FAQ accordion ---------------- */
+// Initial state (height 0, light-green button, plus icon) lives in CSS, so nothing flashes on load.
 document.querySelectorAll<HTMLElement>('.faq_accordin-item-trigger').forEach((trigger, i) => {
   const content = trigger.parentElement?.querySelector<HTMLElement>(':scope > .faq_accordin-item-content');
   const btn = trigger.querySelector<HTMLElement>('.faq_accordin-button');
@@ -232,7 +230,7 @@ document.querySelectorAll<HTMLElement>('.faq_accordin-item-trigger').forEach((tr
   trigger.setAttribute('aria-controls', content.id);
   const toggle = () => {
     open = !open;
-    trigger.classList.toggle('is-open', open);
+    trigger.classList.toggle('is-expanded', open);
     trigger.setAttribute('aria-expanded', String(open));
     const from = content.getBoundingClientRect().height;
     content.style.height = open ? 'auto' : '0px';
@@ -256,8 +254,8 @@ document.querySelectorAll<HTMLElement>('.faq_accordin-item-trigger').forEach((tr
 });
 
 /* ---------------- Slider (data-animation="slide", infinite) ---------------- */
-document.querySelectorAll<HTMLElement>('.w-slider').forEach((slider) => {
-  const slides = [...slider.querySelectorAll<HTMLElement>('.w-slide')];
+document.querySelectorAll<HTMLElement>('.ui-slider').forEach((slider) => {
+  const slides = [...slider.querySelectorAll<HTMLElement>('.ui-slide')];
   const n = slides.length;
   if (n < 2) return;
   const ms = Number(slider.dataset.duration || 500);
@@ -269,9 +267,9 @@ document.querySelectorAll<HTMLElement>('.w-slider').forEach((slider) => {
     s.setAttribute('aria-label', `${i + 1} of ${n}`);
     s.setAttribute('role', 'group');
   });
-  // Slides sit side by side in a nowrap mask (Webflow CSS). Showing slide k = translating every
+  // Slides sit side by side in a nowrap mask . Showing slide k = translating every
   // slide by -k*100%. A move animates only the outgoing and incoming slide, so the infinite
-  // wrap (last -> first) travels in the same direction as any other step, like Webflow.
+  // wrap (last -> first) travels in the same direction as any other step.
   const pos = (k: number) => `translateX(${-k * 100}%)`;
   const setAll = (k: number) =>
     slides.forEach((s, i) => {
@@ -288,8 +286,8 @@ document.querySelectorAll<HTMLElement>('.w-slider').forEach((slider) => {
     slides[from].animate([{ transform: pos(from) }, { transform: pos(from + dir) }], opts);
     slides[to].animate([{ transform: pos(to - dir) }, { transform: pos(to) }], opts);
   };
-  const left = slider.querySelector<HTMLElement>('.w-slider-arrow-left');
-  const right = slider.querySelector<HTMLElement>('.w-slider-arrow-right');
+  const left = slider.querySelector<HTMLElement>('.ui-slider-arrow-left');
+  const right = slider.querySelector<HTMLElement>('.ui-slider-arrow-right');
   for (const [el, d, label] of [
     [left, -1, 'previous slide'],
     [right, 1, 'next slide'],
@@ -311,7 +309,7 @@ document.querySelectorAll<HTMLElement>('.w-slider').forEach((slider) => {
 });
 
 /* ---------------- Video facades ---------------- */
-document.querySelectorAll<HTMLElement>('.w-video[data-video]').forEach((box) => {
+document.querySelectorAll<HTMLElement>('.ui-video[data-video]').forEach((box) => {
   const btn = box.querySelector<HTMLButtonElement>('.video-facade');
   btn?.addEventListener('click', () => {
     const iframe = document.createElement('iframe');

@@ -169,13 +169,13 @@ td, th {
 }
 
 @font-face {
-  font-family: webflow-icons;
+  font-family: ui-icons;
   src: url("data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3HAAAEnAAAADZoaGVhCXYFgQAABNQAAAAkaG10eCe4A1oAAAT4AAAAMGxvY2EDtALGAAAFKAAAABptYXhwABAAPgAABUQAAAAgbmFtZSoCsMsAAAVkAAABznBvc3QAAwAAAAAHNAAAACAAAwP4AZAABQAAApkCzAAAAI8CmQLMAAAB6wAzAQkAAAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAAAAAAAABAAADpAwPA/8AAQAPAAEAAAAABAAAAAAAAAAAAAAAgAAAAAAADAAAAAwAAABwAAQADAAAAHAADAAEAAAAcAAQAQAAAAAwACAACAAQAAQAg5gPpA//9//8AAAAAACDmAOkA//3//wAB/+MaBBcIAAMAAQAAAAAAAAAAAAAAAAABAAH//wAPAAEAAAAAAAAAAAACAAA3OQEAAAAAAQAAAAAAAAAAAAIAADc5AQAAAAABAAAAAAAAAAAAAgAANzkBAAAAAAEBIAAAAyADgAAFAAAJAQcJARcDIP5AQAGA/oBAAcABwED+gP6AQAABAOAAAALgA4AABQAAEwEXCQEH4AHAQP6AAYBAAcABwED+gP6AQAAAAwDAAOADQALAAA8AHwAvAAABISIGHQEUFjMhMjY9ATQmByEiBh0BFBYzITI2PQE0JgchIgYdARQWMyEyNj0BNCYDIP3ADRMTDQJADRMTDf3ADRMTDQJADRMTDf3ADRMTDQJADRMTAsATDSANExMNIA0TwBMNIA0TEw0gDRPAEw0gDRMTDSANEwAAAAABAJ0AtAOBApUABQAACQIHCQEDJP7r/upcAXEBcgKU/usBFVz+fAGEAAAAAAL//f+9BAMDwwAEAAkAABcBJwEXAwE3AQdpA5ps/GZsbAOabPxmbEMDmmz8ZmwDmvxmbAOabAAAAgAA/8AEAAPAAB0AOwAABSInLgEnJjU0Nz4BNzYzMTIXHgEXFhUUBw4BBwYjNTI3PgE3NjU0Jy4BJyYjMSIHDgEHBhUUFx4BFxYzAgBqXV6LKCgoKIteXWpqXV6LKCgoKIteXWpVSktvICEhIG9LSlVVSktvICEhIG9LSlVAKCiLXl1qal1eiygoKCiLXl1qal1eiygoZiEgb0tKVVVKS28gISEgb0tKVVVKS28gIQABAAABwAIAA8AAEgAAEzQ3PgE3NjMxFSIHDgEHBhUxIwAoKIteXWpVSktvICFmAcBqXV6LKChmISBvS0pVAAAAAgAA/8AFtgPAADIAOgAAARYXHgEXFhUUBw4BBwYHIxUhIicuAScmNTQ3PgE3NjMxOAExNDc+ATc2MzIXHgEXFhcVATMJATMVMzUEjD83NlAXFxYXTjU1PQL8kz01Nk8XFxcXTzY1PSIjd1BQWlJJSXInJw3+mdv+2/7c25MCUQYcHFg5OUA/ODlXHBwIAhcXTzY1PTw1Nk8XF1tQUHcjIhwcYUNDTgL+3QFt/pOTkwABAAAAAQAAmM7nP18PPPUACwQAAAAAANciZKUAAAAA1yJkpf/9/70FtgPDAAAACAACAAAAAAAAAAEAAAPA/8AAAAW3//3//QW2AAEAAAAAAAAAAAAAAAAAAAAMBAAAAAAAAAAAAAAAAgAAAAQAASAEAADgBAAAwAQAAJ0EAP/9BAAAAAQAAAAFtwAAAAAAAAAKABQAHgAyAEYAjACiAL4BFgE2AY4AAAABAAAADAA8AAMAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAADgCuAAEAAAAAAAEADQAAAAEAAAAAAAIABwCWAAEAAAAAAAMADQBIAAEAAAAAAAQADQCrAAEAAAAAAAUACwAnAAEAAAAAAAYADQBvAAEAAAAAAAoAGgDSAAMAAQQJAAEAGgANAAMAAQQJAAIADgCdAAMAAQQJAAMAGgBVAAMAAQQJAAQAGgC4AAMAAQQJAAUAFgAyAAMAAQQJAAYAGgB8AAMAAQQJAAoANADsd2ViZmxvdy1pY29ucwB3AGUAYgBmAGwAbwB3AC0AaQBjAG8AbgBzVmVyc2lvbiAxLjAAVgBlAHIAcwBpAG8AbgAgADEALgAwd2ViZmxvdy1pY29ucwB3AGUAYgBmAGwAbwB3AC0AaQBjAG8AbgBzd2ViZmxvdy1pY29ucwB3AGUAYgBmAGwAbwB3AC0AaQBjAG8AbgBzUmVndWxhcgBSAGUAZwB1AGwAYQByd2ViZmxvdy1pY29ucwB3AGUAYgBmAGwAbwB3AC0AaQBjAG8AbgBzRm9udCBnZW5lcmF0ZWQgYnkgSWNvTW9vbi4ARgBvAG4AdAAgAGcAZQBuAGUAcgBhAHQAZQBkACAAYgB5ACAASQBjAG8ATQBvAG8AbgAuAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
 
-[class^="w-icon-"], [class*=" w-icon-"] {
+[class^="ui-icon-"], [class*=" ui-icon-"] {
   speak: none;
   font-variant: normal;
   text-transform: none;
@@ -184,30 +184,30 @@ td, th {
   font-style: normal;
   font-weight: normal;
   line-height: 1;
-  font-family: webflow-icons !important;
+  font-family: ui-icons !important;
 }
 
-.w-icon-slider-right:before {
+.ui-icon-slider-right:before {
   content: "";
 }
 
-.w-icon-slider-left:before {
+.ui-icon-slider-left:before {
   content: "";
 }
 
-.w-icon-nav-menu:before {
+.ui-icon-nav-menu:before {
   content: "";
 }
 
-.w-icon-arrow-down:before, .w-icon-dropdown-toggle:before {
+.ui-icon-arrow-down:before, .ui-icon-dropdown-toggle:before {
   content: "";
 }
 
-.w-icon-file-upload-remove:before {
+.ui-icon-file-upload-remove:before {
   content: "";
 }
 
-.w-icon-file-upload-icon:before {
+.ui-icon-file-upload-icon:before {
   content: "";
 }
 
@@ -235,34 +235,34 @@ img {
   display: inline-block;
 }
 
-html.w-mod-touch * {
+html.ui-mod-touch * {
   background-attachment: scroll !important;
 }
 
-.w-block {
+.ui-block {
   display: block;
 }
 
-.w-inline-block {
+.ui-inline-block {
   max-width: 100%;
   display: inline-block;
 }
 
-.w-clearfix:before, .w-clearfix:after {
+.ui-clearfix:before, .ui-clearfix:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-clearfix:after {
+.ui-clearfix:after {
   clear: both;
 }
 
-.w-hidden {
+.ui-hidden {
   display: none;
 }
 
-.w-button {
+.ui-button {
   color: #fff;
   line-height: inherit;
   cursor: pointer;
@@ -274,11 +274,11 @@ html.w-mod-touch * {
   display: inline-block;
 }
 
-input.w-button {
+input.ui-button {
   -webkit-appearance: button;
 }
 
-:where(button.w-popover-trigger), :where(button.w-modal-trigger) {
+:where(button.ui-popover-trigger), :where(button.ui-modal-trigger) {
   color: inherit;
   cursor: pointer;
   font: inherit;
@@ -292,20 +292,18 @@ input.w-button {
   padding: 0;
 }
 
-:where(.w-popover) {
+:where(.ui-popover) {
   position-anchor: auto;
   position-area: top;
 }
 
-:where(.w-popover[data-w-popover-backdrop-animated], .w-modal[data-w-popover-backdrop-animated])::backdrop {
-  animation: var(--w-backdrop-animation, none);
+
+
+:where(.ui-popover, .ui-modal) {
+  --ui-backdrop-animation: initial;
 }
 
-:where(.w-popover, .w-modal) {
-  --w-backdrop-animation: initial;
-}
-
-.w-popover-mask {
+.ui-popover-mask {
   opacity: 0 !important;
   clip-path: none !important;
   pointer-events: auto !important;
@@ -321,143 +319,63 @@ input.w-button {
   transform: none !important;
 }
 
-.w-popover-mask[popover] {
+.ui-popover-mask[popover] {
   translate: none !important;
   rotate: none !important;
   scale: none !important;
 }
 
-.w-popover-mask::backdrop {
+.ui-popover-mask::backdrop {
   display: none !important;
 }
 
-.w-popover-mask:not(:popover-open) {
+.ui-popover-mask:not(:popover-open) {
   display: none !important;
 }
 
 @supports not selector(:popover-open) {
-  .w-popover-mask {
+  .ui-popover-mask {
     display: none !important;
   }
 }
 
-.w-popover[popover]:not(:popover-open) {
+.ui-popover[popover]:not(:popover-open) {
   display: none;
 }
 
-.w-modal:not([open]):not([popover]) {
+.ui-modal:not([open]):not([popover]) {
   display: none;
 }
 
-.w-modal[popover]:not(:popover-open) {
+.ui-modal[popover]:not(:popover-open) {
   display: none;
 }
 
-:where(.w-modal[data-w-modal-lock-scroll]) {
-  overscroll-behavior: contain;
-}
 
-html[data-w-dynpage] [data-w-cloak] {
-  color: #0000 !important;
-}
 
-.w-code-block {
+
+
+.ui-code-block {
   margin: unset;
 }
 
-pre.w-code-block code {
+pre.ui-code-block code {
   all: inherit;
 }
 
-pre.w-code-block code > span {
+pre.ui-code-block code > span {
   display: block !important;
 }
 
-.w-optimization {
+.ui-optimization {
   display: contents;
 }
 
-.w-webflow-badge, .w-webflow-badge > img {
-  box-sizing: unset;
-  width: unset;
-  height: unset;
-  max-height: unset;
-  max-width: unset;
-  min-height: unset;
-  min-width: unset;
-  margin: unset;
-  padding: unset;
-  float: unset;
-  clear: unset;
-  border: unset;
-  border-radius: unset;
-  background: unset;
-  background-image: unset;
-  background-position: unset;
-  background-size: unset;
-  background-repeat: unset;
-  background-origin: unset;
-  background-clip: unset;
-  background-attachment: unset;
-  background-color: unset;
-  box-shadow: unset;
-  transform: unset;
-  direction: unset;
-  font-family: unset;
-  font-weight: unset;
-  color: unset;
-  font-size: unset;
-  line-height: unset;
-  font-style: unset;
-  font-variant: unset;
-  text-align: unset;
-  letter-spacing: unset;
-  -webkit-text-decoration: unset;
-  text-decoration: unset;
-  text-indent: unset;
-  text-transform: unset;
-  list-style-type: unset;
-  text-shadow: unset;
-  vertical-align: unset;
-  cursor: unset;
-  white-space: unset;
-  word-break: unset;
-  word-spacing: unset;
-  word-wrap: unset;
-  transition: unset;
-}
 
-.w-webflow-badge {
-  white-space: nowrap;
-  cursor: pointer;
-  box-shadow: 0 0 0 1px #0000001a, 0 1px 3px #0000001a;
-  visibility: visible !important;
-  opacity: 1 !important;
-  z-index: 2147483647 !important;
-  color: #aaadb0 !important;
-  width: auto !important;
-  height: auto !important;
-  overflow: unset !important;
-  background-color: #fff !important;
-  border-radius: 3px !important;
-  margin: 0 !important;
-  padding: 6px !important;
-  font-size: 12px !important;
-  line-height: 14px !important;
-  text-decoration: none !important;
-  display: inline-block !important;
-  position: fixed !important;
-  inset: auto 12px 12px auto !important;
-  transform: none !important;
-}
 
-.w-webflow-badge > img {
-  position: unset;
-  visibility: unset !important;
-  opacity: 1 !important;
-  vertical-align: middle !important;
-  display: inline-block !important;
-}
+
+
+
 
 h1, h2, h3, h4, h5, h6 {
   margin-bottom: 10px;
@@ -528,28 +446,28 @@ ul, ol {
   padding-left: 40px;
 }
 
-.w-list-unstyled {
+.ui-list-unstyled {
   padding-left: 0;
   list-style: none;
 }
 
-.w-embed:before, .w-embed:after {
+.ui-embed:before, .ui-embed:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-embed:after {
+.ui-embed:after {
   clear: both;
 }
 
-.w-video {
+.ui-video {
   width: 100%;
   padding: 0;
   position: relative;
 }
 
-.w-video iframe, .w-video object, .w-video embed {
+.ui-video iframe, .ui-video object, .ui-video embed {
   border: none;
   width: 100%;
   height: 100%;
@@ -570,18 +488,18 @@ button, [type="button"], [type="reset"] {
   border: 0;
 }
 
-.w-form {
+.ui-form {
   margin: 0 0 15px;
 }
 
-.w-form-done {
+.ui-form-done {
   text-align: center;
   background-color: #ddd;
   padding: 20px;
   display: none;
 }
 
-.w-form-fail {
+.ui-form-fail {
   background-color: #ffdede;
   margin-top: 10px;
   padding: 10px;
@@ -594,7 +512,7 @@ label {
   display: block;
 }
 
-.w-input, .w-select {
+.ui-input, .ui-select {
   color: #333;
   vertical-align: middle;
   background-color: #fff;
@@ -608,70 +526,70 @@ label {
   display: block;
 }
 
-.w-input::placeholder, .w-select::placeholder {
+.ui-input::placeholder, .ui-select::placeholder {
   color: #999;
 }
 
-.w-input:focus, .w-select:focus {
+.ui-input:focus, .ui-select:focus {
   border-color: #3898ec;
   outline: 0;
 }
 
-.w-input[disabled], .w-select[disabled], .w-input[readonly], .w-select[readonly], fieldset[disabled] .w-input, fieldset[disabled] .w-select {
+.ui-input[disabled], .ui-select[disabled], .ui-input[readonly], .ui-select[readonly], fieldset[disabled] .ui-input, fieldset[disabled] .ui-select {
   cursor: not-allowed;
 }
 
-.w-input[disabled]:not(.w-input-disabled), .w-select[disabled]:not(.w-input-disabled), .w-input[readonly], .w-select[readonly], fieldset[disabled]:not(.w-input-disabled) .w-input, fieldset[disabled]:not(.w-input-disabled) .w-select {
+.ui-input[disabled]:not(.ui-input-disabled), .ui-select[disabled]:not(.ui-input-disabled), .ui-input[readonly], .ui-select[readonly], fieldset[disabled]:not(.ui-input-disabled) .ui-input, fieldset[disabled]:not(.ui-input-disabled) .ui-select {
   background-color: #eee;
 }
 
-textarea.w-input, textarea.w-select {
+textarea.ui-input, textarea.ui-select {
   height: auto;
 }
 
-.w-select {
+.ui-select {
   background-color: #f3f3f3;
 }
 
-.w-select[multiple] {
+.ui-select[multiple] {
   height: auto;
 }
 
-.w-form-label {
+.ui-form-label {
   cursor: pointer;
   margin-bottom: 0;
   font-weight: normal;
   display: inline-block;
 }
 
-.w-radio {
+.ui-radio {
   margin-bottom: 5px;
   padding-left: 20px;
   display: block;
 }
 
-.w-radio:before, .w-radio:after {
+.ui-radio:before, .ui-radio:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-radio:after {
+.ui-radio:after {
   clear: both;
 }
 
-.w-radio-input {
+.ui-radio-input {
   float: left;
   margin: 3px 0 0 -20px;
   line-height: normal;
 }
 
-.w-file-upload {
+.ui-file-upload {
   margin-bottom: 10px;
   display: block;
 }
 
-.w-file-upload-input {
+.ui-file-upload-input {
   opacity: 0;
   z-index: -100;
   width: .1px;
@@ -680,21 +598,21 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-file-upload-default, .w-file-upload-uploading, .w-file-upload-success {
+.ui-file-upload-default, .ui-file-upload-uploading, .ui-file-upload-success {
   color: #333;
   display: inline-block;
 }
 
-.w-file-upload-error {
+.ui-file-upload-error {
   margin-top: 10px;
   display: block;
 }
 
-.w-file-upload-default.w-hidden, .w-file-upload-uploading.w-hidden, .w-file-upload-error.w-hidden, .w-file-upload-success.w-hidden {
+.ui-file-upload-default.ui-hidden, .ui-file-upload-uploading.ui-hidden, .ui-file-upload-error.ui-hidden, .ui-file-upload-success.ui-hidden {
   display: none;
 }
 
-.w-file-upload-uploading-btn {
+.ui-file-upload-uploading-btn {
   cursor: pointer;
   background-color: #fafafa;
   border: 1px solid #ccc;
@@ -705,7 +623,7 @@ textarea.w-input, textarea.w-select {
   display: flex;
 }
 
-.w-file-upload-file {
+.ui-file-upload-file {
   background-color: #fafafa;
   border: 1px solid #ccc;
   flex-grow: 1;
@@ -715,13 +633,13 @@ textarea.w-input, textarea.w-select {
   display: flex;
 }
 
-.w-file-upload-file-name {
+.ui-file-upload-file-name {
   font-size: 14px;
   font-weight: normal;
   display: block;
 }
 
-.w-file-remove-link {
+.ui-file-remove-link {
   cursor: pointer;
   width: auto;
   height: auto;
@@ -731,24 +649,24 @@ textarea.w-input, textarea.w-select {
   display: block;
 }
 
-.w-icon-file-upload-remove {
+.ui-icon-file-upload-remove {
   margin: auto;
   font-size: 10px;
 }
 
-.w-file-upload-error-msg {
+.ui-file-upload-error-msg {
   color: #ea384c;
   padding: 2px 0;
   display: inline-block;
 }
 
-.w-file-upload-info {
+.ui-file-upload-info {
   padding: 0 12px;
   line-height: 38px;
   display: inline-block;
 }
 
-.w-file-upload-label {
+.ui-file-upload-label {
   cursor: pointer;
   background-color: #fafafa;
   border: 1px solid #ccc;
@@ -759,53 +677,53 @@ textarea.w-input, textarea.w-select {
   display: inline-block;
 }
 
-.w-icon-file-upload-icon, .w-icon-file-upload-uploading {
+.ui-icon-file-upload-icon, .ui-icon-file-upload-uploading {
   width: 20px;
   margin-right: 8px;
   display: inline-block;
 }
 
-.w-icon-file-upload-uploading {
+.ui-icon-file-upload-uploading {
   height: 20px;
 }
 
-.w-container {
+.ui-container {
   max-width: 940px;
   margin-left: auto;
   margin-right: auto;
 }
 
-.w-container:before, .w-container:after {
+.ui-container:before, .ui-container:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-container:after {
+.ui-container:after {
   clear: both;
 }
 
-.w-container .w-row {
+.ui-container .ui-row {
   margin-left: -10px;
   margin-right: -10px;
 }
 
-.w-row:before, .w-row:after {
+.ui-row:before, .ui-row:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-row:after {
+.ui-row:after {
   clear: both;
 }
 
-.w-row .w-row {
+.ui-row .ui-row {
   margin-left: 0;
   margin-right: 0;
 }
 
-.w-col {
+.ui-col {
   float: left;
   width: 100%;
   min-height: 1px;
@@ -814,125 +732,125 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-col .w-col {
+.ui-col .ui-col {
   padding-left: 0;
   padding-right: 0;
 }
 
-.w-col-1 {
+.ui-col-1 {
   width: 8.33333%;
 }
 
-.w-col-2 {
+.ui-col-2 {
   width: 16.6667%;
 }
 
-.w-col-3 {
+.ui-col-3 {
   width: 25%;
 }
 
-.w-col-4 {
+.ui-col-4 {
   width: 33.3333%;
 }
 
-.w-col-5 {
+.ui-col-5 {
   width: 41.6667%;
 }
 
-.w-col-6 {
+.ui-col-6 {
   width: 50%;
 }
 
-.w-col-7 {
+.ui-col-7 {
   width: 58.3333%;
 }
 
-.w-col-8 {
+.ui-col-8 {
   width: 66.6667%;
 }
 
-.w-col-9 {
+.ui-col-9 {
   width: 75%;
 }
 
-.w-col-10 {
+.ui-col-10 {
   width: 83.3333%;
 }
 
-.w-col-11 {
+.ui-col-11 {
   width: 91.6667%;
 }
 
-.w-col-12 {
+.ui-col-12 {
   width: 100%;
 }
 
-.w-hidden-main {
+.ui-hidden-main {
   display: none !important;
 }
 
 @media screen and (max-width: 991px) {
-  .w-container {
+  .ui-container {
     max-width: 728px;
   }
 
-  .w-hidden-main {
+  .ui-hidden-main {
     display: inherit !important;
   }
 
-  .w-hidden-medium {
+  .ui-hidden-medium {
     display: none !important;
   }
 
-  .w-col-medium-1 {
+  .ui-col-medium-1 {
     width: 8.33333%;
   }
 
-  .w-col-medium-2 {
+  .ui-col-medium-2 {
     width: 16.6667%;
   }
 
-  .w-col-medium-3 {
+  .ui-col-medium-3 {
     width: 25%;
   }
 
-  .w-col-medium-4 {
+  .ui-col-medium-4 {
     width: 33.3333%;
   }
 
-  .w-col-medium-5 {
+  .ui-col-medium-5 {
     width: 41.6667%;
   }
 
-  .w-col-medium-6 {
+  .ui-col-medium-6 {
     width: 50%;
   }
 
-  .w-col-medium-7 {
+  .ui-col-medium-7 {
     width: 58.3333%;
   }
 
-  .w-col-medium-8 {
+  .ui-col-medium-8 {
     width: 66.6667%;
   }
 
-  .w-col-medium-9 {
+  .ui-col-medium-9 {
     width: 75%;
   }
 
-  .w-col-medium-10 {
+  .ui-col-medium-10 {
     width: 83.3333%;
   }
 
-  .w-col-medium-11 {
+  .ui-col-medium-11 {
     width: 91.6667%;
   }
 
-  .w-col-medium-12 {
+  .ui-col-medium-12 {
     width: 100%;
   }
 
-  .w-col-stack {
+  .ui-col-stack {
     width: 100%;
     left: auto;
     right: auto;
@@ -940,171 +858,171 @@ textarea.w-input, textarea.w-select {
 }
 
 @media screen and (max-width: 767px) {
-  .w-hidden-main, .w-hidden-medium {
+  .ui-hidden-main, .ui-hidden-medium {
     display: inherit !important;
   }
 
-  .w-hidden-small {
+  .ui-hidden-small {
     display: none !important;
   }
 
-  .w-row, .w-container .w-row {
+  .ui-row, .ui-container .ui-row {
     margin-left: 0;
     margin-right: 0;
   }
 
-  .w-col {
+  .ui-col {
     width: 100%;
     left: auto;
     right: auto;
   }
 
-  .w-col-small-1 {
+  .ui-col-small-1 {
     width: 8.33333%;
   }
 
-  .w-col-small-2 {
+  .ui-col-small-2 {
     width: 16.6667%;
   }
 
-  .w-col-small-3 {
+  .ui-col-small-3 {
     width: 25%;
   }
 
-  .w-col-small-4 {
+  .ui-col-small-4 {
     width: 33.3333%;
   }
 
-  .w-col-small-5 {
+  .ui-col-small-5 {
     width: 41.6667%;
   }
 
-  .w-col-small-6 {
+  .ui-col-small-6 {
     width: 50%;
   }
 
-  .w-col-small-7 {
+  .ui-col-small-7 {
     width: 58.3333%;
   }
 
-  .w-col-small-8 {
+  .ui-col-small-8 {
     width: 66.6667%;
   }
 
-  .w-col-small-9 {
+  .ui-col-small-9 {
     width: 75%;
   }
 
-  .w-col-small-10 {
+  .ui-col-small-10 {
     width: 83.3333%;
   }
 
-  .w-col-small-11 {
+  .ui-col-small-11 {
     width: 91.6667%;
   }
 
-  .w-col-small-12 {
+  .ui-col-small-12 {
     width: 100%;
   }
 }
 
 @media screen and (max-width: 479px) {
-  .w-container {
+  .ui-container {
     max-width: none;
   }
 
-  .w-hidden-main, .w-hidden-medium, .w-hidden-small {
+  .ui-hidden-main, .ui-hidden-medium, .ui-hidden-small {
     display: inherit !important;
   }
 
-  .w-hidden-tiny {
+  .ui-hidden-tiny {
     display: none !important;
   }
 
-  .w-col {
+  .ui-col {
     width: 100%;
   }
 
-  .w-col-tiny-1 {
+  .ui-col-tiny-1 {
     width: 8.33333%;
   }
 
-  .w-col-tiny-2 {
+  .ui-col-tiny-2 {
     width: 16.6667%;
   }
 
-  .w-col-tiny-3 {
+  .ui-col-tiny-3 {
     width: 25%;
   }
 
-  .w-col-tiny-4 {
+  .ui-col-tiny-4 {
     width: 33.3333%;
   }
 
-  .w-col-tiny-5 {
+  .ui-col-tiny-5 {
     width: 41.6667%;
   }
 
-  .w-col-tiny-6 {
+  .ui-col-tiny-6 {
     width: 50%;
   }
 
-  .w-col-tiny-7 {
+  .ui-col-tiny-7 {
     width: 58.3333%;
   }
 
-  .w-col-tiny-8 {
+  .ui-col-tiny-8 {
     width: 66.6667%;
   }
 
-  .w-col-tiny-9 {
+  .ui-col-tiny-9 {
     width: 75%;
   }
 
-  .w-col-tiny-10 {
+  .ui-col-tiny-10 {
     width: 83.3333%;
   }
 
-  .w-col-tiny-11 {
+  .ui-col-tiny-11 {
     width: 91.6667%;
   }
 
-  .w-col-tiny-12 {
+  .ui-col-tiny-12 {
     width: 100%;
   }
 }
 
-.w-widget {
+.ui-widget {
   position: relative;
 }
 
-.w-widget-map {
+.ui-widget-map {
   width: 100%;
   height: 400px;
 }
 
-.w-widget-map label {
+.ui-widget-map label {
   width: auto;
   display: inline;
 }
 
-.w-widget-map img {
+.ui-widget-map img {
   max-width: inherit;
 }
 
-.w-widget-map .gm-style-iw {
+.ui-widget-map .gm-style-iw {
   text-align: center;
 }
 
-.w-widget-map .gm-style-iw > button {
+.ui-widget-map .gm-style-iw > button {
   display: none !important;
 }
 
-.w-widget-twitter {
+.ui-widget-twitter {
   overflow: hidden;
 }
 
-.w-widget-twitter-count-shim {
+.ui-widget-twitter-count-shim {
   vertical-align: top;
   text-align: center;
   background: #fff;
@@ -1116,13 +1034,13 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-widget-twitter-count-shim * {
+.ui-widget-twitter-count-shim * {
   pointer-events: none;
   -webkit-user-select: none;
   user-select: none;
 }
 
-.w-widget-twitter-count-shim .w-widget-twitter-count-inner {
+.ui-widget-twitter-count-shim .ui-widget-twitter-count-inner {
   text-align: center;
   color: #999;
   font-family: serif;
@@ -1131,31 +1049,31 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-widget-twitter-count-shim .w-widget-twitter-count-clear {
+.ui-widget-twitter-count-shim .ui-widget-twitter-count-clear {
   display: block;
   position: relative;
 }
 
-.w-widget-twitter-count-shim.w--large {
+.ui-widget-twitter-count-shim.is-large {
   width: 36px;
   height: 28px;
 }
 
-.w-widget-twitter-count-shim.w--large .w-widget-twitter-count-inner {
+.ui-widget-twitter-count-shim.is-large .ui-widget-twitter-count-inner {
   font-size: 18px;
   line-height: 18px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical) {
+.ui-widget-twitter-count-shim:not(.is-vertical) {
   margin-left: 5px;
   margin-right: 8px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical).w--large {
+.ui-widget-twitter-count-shim:not(.is-vertical).is-large {
   margin-left: 6px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical):before, .w-widget-twitter-count-shim:not(.w--vertical):after {
+.ui-widget-twitter-count-shim:not(.is-vertical):before, .ui-widget-twitter-count-shim:not(.is-vertical):after {
   content: " ";
   pointer-events: none;
   border: solid #0000;
@@ -1166,39 +1084,39 @@ textarea.w-input, textarea.w-select {
   left: 0;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical):before {
+.ui-widget-twitter-count-shim:not(.is-vertical):before {
   border-width: 4px;
   border-color: #75869600 #5d6c7b #75869600 #75869600;
   margin-top: -4px;
   margin-left: -9px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical).w--large:before {
+.ui-widget-twitter-count-shim:not(.is-vertical).is-large:before {
   border-width: 5px;
   margin-top: -5px;
   margin-left: -10px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical):after {
+.ui-widget-twitter-count-shim:not(.is-vertical):after {
   border-width: 4px;
   border-color: #fff0 #fff #fff0 #fff0;
   margin-top: -4px;
   margin-left: -8px;
 }
 
-.w-widget-twitter-count-shim:not(.w--vertical).w--large:after {
+.ui-widget-twitter-count-shim:not(.is-vertical).is-large:after {
   border-width: 5px;
   margin-top: -5px;
   margin-left: -9px;
 }
 
-.w-widget-twitter-count-shim.w--vertical {
+.ui-widget-twitter-count-shim.is-vertical {
   width: 61px;
   height: 33px;
   margin-bottom: 8px;
 }
 
-.w-widget-twitter-count-shim.w--vertical:before, .w-widget-twitter-count-shim.w--vertical:after {
+.ui-widget-twitter-count-shim.is-vertical:before, .ui-widget-twitter-count-shim.is-vertical:after {
   content: " ";
   pointer-events: none;
   border: solid #0000;
@@ -1209,35 +1127,35 @@ textarea.w-input, textarea.w-select {
   left: 50%;
 }
 
-.w-widget-twitter-count-shim.w--vertical:before {
+.ui-widget-twitter-count-shim.is-vertical:before {
   border-width: 5px;
   border-color: #5d6c7b #75869600 #75869600;
   margin-left: -5px;
 }
 
-.w-widget-twitter-count-shim.w--vertical:after {
+.ui-widget-twitter-count-shim.is-vertical:after {
   border-width: 4px;
   border-color: #fff #fff0 #fff0;
   margin-left: -4px;
 }
 
-.w-widget-twitter-count-shim.w--vertical .w-widget-twitter-count-inner {
+.ui-widget-twitter-count-shim.is-vertical .ui-widget-twitter-count-inner {
   font-size: 18px;
   line-height: 22px;
 }
 
-.w-widget-twitter-count-shim.w--vertical.w--large {
+.ui-widget-twitter-count-shim.is-vertical.is-large {
   width: 76px;
 }
 
-.w-background-video {
+.ui-background-video {
   color: #fff;
   height: 500px;
   position: relative;
   overflow: hidden;
 }
 
-.w-background-video > video {
+.ui-background-video > video {
   object-fit: cover;
   z-index: -100;
   background-position: 50%;
@@ -1249,12 +1167,12 @@ textarea.w-input, textarea.w-select {
   inset: -100%;
 }
 
-.w-background-video > video::-webkit-media-controls-start-playback-button {
+.ui-background-video > video::-webkit-media-controls-start-playback-button {
   -webkit-appearance: none;
   display: none !important;
 }
 
-.w-background-video--control {
+.ui-background-video--control {
   background-color: #0000;
   padding: 0;
   position: absolute;
@@ -1262,11 +1180,11 @@ textarea.w-input, textarea.w-select {
   right: 1em;
 }
 
-.w-background-video--control > [hidden] {
+.ui-background-video--control > [hidden] {
   display: none !important;
 }
 
-.w-slider {
+.ui-slider {
   text-align: center;
   clear: both;
   -webkit-tap-highlight-color: #0000;
@@ -1276,7 +1194,7 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-slider-mask {
+.ui-slider-mask {
   z-index: 1;
   white-space: nowrap;
   height: 100%;
@@ -1287,7 +1205,7 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-slide {
+.ui-slide {
   vertical-align: top;
   white-space: normal;
   text-align: left;
@@ -1297,7 +1215,7 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-slider-nav {
+.ui-slider-nav {
   z-index: 2;
   text-align: center;
   -webkit-tap-highlight-color: #0000;
@@ -1309,11 +1227,11 @@ textarea.w-input, textarea.w-select {
   inset: auto 0 0;
 }
 
-.w-slider-nav.w-round > div {
+.ui-slider-nav.ui-round > div {
   border-radius: 100%;
 }
 
-.w-slider-nav.w-num > div {
+.ui-slider-nav.ui-num > div {
   width: auto;
   height: auto;
   font-size: inherit;
@@ -1321,23 +1239,23 @@ textarea.w-input, textarea.w-select {
   padding: .2em .5em;
 }
 
-.w-slider-nav.w-shadow > div {
+.ui-slider-nav.ui-shadow > div {
   box-shadow: 0 0 3px #3336;
 }
 
-.w-slider-nav-invert {
+.ui-slider-nav-invert {
   color: #fff;
 }
 
-.w-slider-nav-invert > div {
+.ui-slider-nav-invert > div {
   background-color: #2226;
 }
 
-.w-slider-nav-invert > div.w-active {
+.ui-slider-nav-invert > div.ui-active {
   background-color: #222;
 }
 
-.w-slider-dot {
+.ui-slider-dot {
   cursor: pointer;
   background-color: #fff6;
   width: 1em;
@@ -1348,20 +1266,20 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-slider-dot.w-active {
+.ui-slider-dot.ui-active {
   background-color: #fff;
 }
 
-.w-slider-dot:focus {
+.ui-slider-dot:focus {
   outline: none;
   box-shadow: 0 0 0 2px #fff;
 }
 
-.w-slider-dot:focus.w-active {
+.ui-slider-dot:focus.ui-active {
   box-shadow: none;
 }
 
-.w-slider-arrow-left, .w-slider-arrow-right {
+.ui-slider-arrow-left, .ui-slider-arrow-right {
   cursor: pointer;
   color: #fff;
   -webkit-tap-highlight-color: #0000;
@@ -1376,32 +1294,32 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-slider-arrow-left [class^="w-icon-"], .w-slider-arrow-right [class^="w-icon-"], .w-slider-arrow-left [class*=" w-icon-"], .w-slider-arrow-right [class*=" w-icon-"] {
+.ui-slider-arrow-left [class^="ui-icon-"], .ui-slider-arrow-right [class^="ui-icon-"], .ui-slider-arrow-left [class*=" ui-icon-"], .ui-slider-arrow-right [class*=" ui-icon-"] {
   position: absolute;
 }
 
-.w-slider-arrow-left:focus, .w-slider-arrow-right:focus {
+.ui-slider-arrow-left:focus, .ui-slider-arrow-right:focus {
   outline: 0;
 }
 
-.w-slider-arrow-left {
+.ui-slider-arrow-left {
   z-index: 3;
   right: auto;
 }
 
-.w-slider-arrow-right {
+.ui-slider-arrow-right {
   z-index: 4;
   left: auto;
 }
 
-.w-icon-slider-left, .w-icon-slider-right {
+.ui-icon-slider-left, .ui-icon-slider-right {
   width: 1em;
   height: 1em;
   margin: auto;
   inset: 0;
 }
 
-.w-slider-aria-label {
+.ui-slider-aria-label {
   clip: rect(0 0 0 0);
   border: 0;
   width: 1px;
@@ -1412,11 +1330,11 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-slider-force-show {
+.ui-slider-force-show {
   display: block !important;
 }
 
-.w-dropdown {
+.ui-dropdown {
   text-align: left;
   z-index: 900;
   margin-left: auto;
@@ -1425,7 +1343,7 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-dropdown-btn, .w-dropdown-toggle, .w-dropdown-link {
+.ui-dropdown-btn, .ui-dropdown-toggle, .ui-dropdown-link {
   vertical-align: top;
   color: #222;
   text-align: left;
@@ -1437,7 +1355,7 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-dropdown-toggle {
+.ui-dropdown-toggle {
   -webkit-user-select: none;
   user-select: none;
   cursor: pointer;
@@ -1445,11 +1363,11 @@ textarea.w-input, textarea.w-select {
   display: inline-block;
 }
 
-.w-dropdown-toggle:focus {
+.ui-dropdown-toggle:focus {
   outline: 0;
 }
 
-.w-icon-dropdown-toggle {
+.ui-icon-dropdown-toggle {
   width: 1em;
   height: 1em;
   margin: auto 20px auto auto;
@@ -1459,32 +1377,32 @@ textarea.w-input, textarea.w-select {
   right: 0;
 }
 
-.w-dropdown-list {
+.ui-dropdown-list {
   background: #ddd;
   min-width: 100%;
   display: none;
   position: absolute;
 }
 
-.w-dropdown-list.w--open {
+.ui-dropdown-list.is-open {
   display: block;
 }
 
-.w-dropdown-link {
+.ui-dropdown-link {
   color: #222;
   padding: 10px 20px;
   display: block;
 }
 
-.w-dropdown-link.w--current {
+.ui-dropdown-link.is-current {
   color: #0082f3;
 }
 
-.w-dropdown-link:focus {
+.ui-dropdown-link:focus {
   outline: 0;
 }
 
-.w-lightbox-backdrop {
+.ui-lightbox-backdrop {
   cursor: auto;
   letter-spacing: normal;
   text-indent: 0;
@@ -1515,66 +1433,66 @@ textarea.w-input, textarea.w-select {
   -webkit-transform: translate(0);
 }
 
-.w-lightbox-backdrop, .w-lightbox-container {
+.ui-lightbox-backdrop, .ui-lightbox-container {
   -webkit-overflow-scrolling: touch;
   height: 100%;
   overflow: auto;
 }
 
-.w-lightbox-content {
+.ui-lightbox-content {
   height: 100vh;
   position: relative;
   overflow: hidden;
 }
 
-.w-lightbox-view {
+.ui-lightbox-view {
   opacity: 0;
   width: 100vw;
   height: 100vh;
   position: absolute;
 }
 
-.w-lightbox-view:before {
+.ui-lightbox-view:before {
   content: "";
   height: 100vh;
 }
 
-.w-lightbox-group, .w-lightbox-group .w-lightbox-view, .w-lightbox-group .w-lightbox-view:before {
+.ui-lightbox-group, .ui-lightbox-group .ui-lightbox-view, .ui-lightbox-group .ui-lightbox-view:before {
   height: 86vh;
 }
 
-.w-lightbox-frame, .w-lightbox-view:before {
+.ui-lightbox-frame, .ui-lightbox-view:before {
   vertical-align: middle;
   display: inline-block;
 }
 
-.w-lightbox-figure {
+.ui-lightbox-figure {
   margin: 0;
   position: relative;
 }
 
-.w-lightbox-group .w-lightbox-figure {
+.ui-lightbox-group .ui-lightbox-figure {
   cursor: pointer;
 }
 
-.w-lightbox-img {
+.ui-lightbox-img {
   width: auto;
   max-width: none;
   height: auto;
 }
 
-.w-lightbox-image {
+.ui-lightbox-image {
   float: none;
   max-width: 100vw;
   max-height: 100vh;
   display: block;
 }
 
-.w-lightbox-group .w-lightbox-image {
+.ui-lightbox-group .ui-lightbox-image {
   max-height: 86vh;
 }
 
-.w-lightbox-caption {
+.ui-lightbox-caption {
   text-align: left;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1587,14 +1505,14 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-lightbox-embed {
+.ui-lightbox-embed {
   width: 100%;
   height: 100%;
   position: absolute;
   inset: 0;
 }
 
-.w-lightbox-control {
+.ui-lightbox-control {
   cursor: pointer;
   background-position: center;
   background-repeat: no-repeat;
@@ -1605,28 +1523,28 @@ textarea.w-input, textarea.w-select {
   top: 0;
 }
 
-.w-lightbox-left {
+.ui-lightbox-left {
   background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0yMCAwIDI0IDQwIiB3aWR0aD0iMjQiIGhlaWdodD0iNDAiPjxnIHRyYW5zZm9ybT0icm90YXRlKDQ1KSI+PHBhdGggZD0ibTAgMGg1djIzaDIzdjVoLTI4eiIgb3BhY2l0eT0iLjQiLz48cGF0aCBkPSJtMSAxaDN2MjNoMjN2M2gtMjZ6IiBmaWxsPSIjZmZmIi8+PC9nPjwvc3ZnPg==");
   display: none;
   bottom: 0;
   left: 0;
 }
 
-.w-lightbox-right {
+.ui-lightbox-right {
   background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii00IDAgMjQgNDAiIHdpZHRoPSIyNCIgaGVpZ2h0PSI0MCI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJtMC0waDI4djI4aC01di0yM2gtMjN6IiBvcGFjaXR5PSIuNCIvPjxwYXRoIGQ9Im0xIDFoMjZ2MjZoLTN2LTIzaC0yM3oiIGZpbGw9IiNmZmYiLz48L2c+PC9zdmc+");
   display: none;
   bottom: 0;
   right: 0;
 }
 
-.w-lightbox-close {
+.ui-lightbox-close {
   background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii00IDAgMTggMTciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNyI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJtMCAwaDd2LTdoNXY3aDd2NWgtN3Y3aC01di03aC03eiIgb3BhY2l0eT0iLjQiLz48cGF0aCBkPSJtMSAxaDd2LTdoM3Y3aDd2M2gtN3Y3aC0zdi03aC03eiIgZmlsbD0iI2ZmZiIvPjwvZz48L3N2Zz4=");
   background-size: 18px;
   height: 2.6em;
   right: 0;
 }
 
-.w-lightbox-strip {
+.ui-lightbox-strip {
   white-space: nowrap;
   padding: 0 1vh;
   line-height: 0;
@@ -1637,7 +1555,7 @@ textarea.w-input, textarea.w-select {
   overflow: auto hidden;
 }
 
-.w-lightbox-item {
+.ui-lightbox-item {
   box-sizing: content-box;
   cursor: pointer;
   width: 10vh;
@@ -1646,36 +1564,36 @@ textarea.w-input, textarea.w-select {
   -webkit-transform: translate3d(0, 0, 0);
 }
 
-.w-lightbox-active {
+.ui-lightbox-active {
   opacity: .3;
 }
 
-.w-lightbox-thumbnail {
+.ui-lightbox-thumbnail {
   background: #222;
   height: 10vh;
   position: relative;
   overflow: hidden;
 }
 
-.w-lightbox-thumbnail-image {
+.ui-lightbox-thumbnail-image {
   position: absolute;
   top: 0;
   left: 0;
 }
 
-.w-lightbox-thumbnail .w-lightbox-tall {
+.ui-lightbox-thumbnail .ui-lightbox-tall {
   width: 100%;
   top: 50%;
   transform: translate(0, -50%);
 }
 
-.w-lightbox-thumbnail .w-lightbox-wide {
+.ui-lightbox-thumbnail .ui-lightbox-wide {
   height: 100%;
   left: 50%;
   transform: translate(-50%);
 }
 
-.w-lightbox-spinner {
+.ui-lightbox-spinner {
   box-sizing: border-box;
   border: 5px solid #0006;
   border-radius: 50%;
@@ -1689,7 +1607,7 @@ textarea.w-input, textarea.w-select {
   left: 50%;
 }
 
-.w-lightbox-spinner:after {
+.ui-lightbox-spinner:after {
   content: "";
   border: 3px solid #0000;
   border-bottom-color: #fff;
@@ -1698,127 +1616,127 @@ textarea.w-input, textarea.w-select {
   inset: -4px;
 }
 
-.w-lightbox-hide {
+.ui-lightbox-hide {
   display: none;
 }
 
-.w-lightbox-noscroll {
+.ui-lightbox-noscroll {
   overflow: hidden;
 }
 
 @media (min-width: 768px) {
-  .w-lightbox-content {
+  .ui-lightbox-content {
     height: 96vh;
     margin-top: 2vh;
   }
 
-  .w-lightbox-view, .w-lightbox-view:before {
+  .ui-lightbox-view, .ui-lightbox-view:before {
     height: 96vh;
   }
 
-  .w-lightbox-group, .w-lightbox-group .w-lightbox-view, .w-lightbox-group .w-lightbox-view:before {
+  .ui-lightbox-group, .ui-lightbox-group .ui-lightbox-view, .ui-lightbox-group .ui-lightbox-view:before {
     height: 84vh;
   }
 
-  .w-lightbox-image {
+  .ui-lightbox-image {
     max-width: 96vw;
     max-height: 96vh;
   }
 
-  .w-lightbox-group .w-lightbox-image {
+  .ui-lightbox-group .ui-lightbox-image {
     max-width: 82.3vw;
     max-height: 84vh;
   }
 
-  .w-lightbox-left, .w-lightbox-right {
+  .ui-lightbox-left, .ui-lightbox-right {
     opacity: .5;
     display: block;
   }
 
-  .w-lightbox-close {
+  .ui-lightbox-close {
     opacity: .8;
   }
 
-  .w-lightbox-control:hover {
+  .ui-lightbox-control:hover {
     opacity: 1;
   }
 }
 
-.w-lightbox-inactive, .w-lightbox-inactive:hover {
+.ui-lightbox-inactive, .ui-lightbox-inactive:hover {
   opacity: 0;
   pointer-events: none;
 }
 
-.w-richtext:before, .w-richtext:after {
+.ui-richtext:before, .ui-richtext:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-richtext:after {
+.ui-richtext:after {
   clear: both;
 }
 
-.w-richtext[contenteditable="true"]:before, .w-richtext[contenteditable="true"]:after {
+.ui-richtext[contenteditable="true"]:before, .ui-richtext[contenteditable="true"]:after {
   white-space: initial;
 }
 
-.w-richtext ol, .w-richtext ul {
+.ui-richtext ol, .ui-richtext ul {
   overflow: hidden;
 }
 
-.w-richtext .w-richtext-figure-selected.w-richtext-figure-type-video div:after, .w-richtext .w-richtext-figure-selected[data-rt-type="video"] div:after, .w-richtext .w-richtext-figure-selected.w-richtext-figure-type-image div, .w-richtext .w-richtext-figure-selected[data-rt-type="image"] div {
+.ui-richtext .ui-richtext-figure-selected.ui-richtext-figure-type-video div:after, .ui-richtext .ui-richtext-figure-selected[data-rt-type="video"] div:after, .ui-richtext .ui-richtext-figure-selected.ui-richtext-figure-type-image div, .ui-richtext .ui-richtext-figure-selected[data-rt-type="image"] div {
   outline: 2px solid #2895f7;
 }
 
-.w-richtext figure.w-richtext-figure-type-video > div:after, .w-richtext figure[data-rt-type="video"] > div:after {
+.ui-richtext figure.ui-richtext-figure-type-video > div:after, .ui-richtext figure[data-rt-type="video"] > div:after {
   content: "";
   display: none;
   position: absolute;
   inset: 0;
 }
 
-.w-richtext figure {
+.ui-richtext figure {
   max-width: 60%;
   position: relative;
 }
 
-.w-richtext figure > div:before {
+.ui-richtext figure > div:before {
   cursor: default !important;
 }
 
-.w-richtext figure img {
+.ui-richtext figure img {
   width: 100%;
 }
 
-.w-richtext figure figcaption.w-richtext-figcaption-placeholder {
+.ui-richtext figure figcaption.ui-richtext-figcaption-placeholder {
   opacity: .6;
 }
 
-.w-richtext figure div {
+.ui-richtext figure div {
   color: #0000;
   font-size: 0;
 }
 
-.w-richtext figure.w-richtext-figure-type-image, .w-richtext figure[data-rt-type="image"] {
+.ui-richtext figure.ui-richtext-figure-type-image, .ui-richtext figure[data-rt-type="image"] {
   display: table;
 }
 
-.w-richtext figure.w-richtext-figure-type-image > div, .w-richtext figure[data-rt-type="image"] > div {
+.ui-richtext figure.ui-richtext-figure-type-image > div, .ui-richtext figure[data-rt-type="image"] > div {
   display: inline-block;
 }
 
-.w-richtext figure.w-richtext-figure-type-image > figcaption, .w-richtext figure[data-rt-type="image"] > figcaption {
+.ui-richtext figure.ui-richtext-figure-type-image > figcaption, .ui-richtext figure[data-rt-type="image"] > figcaption {
   caption-side: bottom;
   display: table-caption;
 }
 
-.w-richtext figure.w-richtext-figure-type-video, .w-richtext figure[data-rt-type="video"] {
+.ui-richtext figure.ui-richtext-figure-type-video, .ui-richtext figure[data-rt-type="video"] {
   width: 60%;
   height: 0;
 }
 
-.w-richtext figure.w-richtext-figure-type-video iframe, .w-richtext figure[data-rt-type="video"] iframe {
+.ui-richtext figure.ui-richtext-figure-type-video iframe, .ui-richtext figure[data-rt-type="video"] iframe {
   width: 100%;
   height: 100%;
   position: absolute;
@@ -1826,25 +1744,25 @@ textarea.w-input, textarea.w-select {
   left: 0;
 }
 
-.w-richtext figure.w-richtext-figure-type-video > div, .w-richtext figure[data-rt-type="video"] > div {
+.ui-richtext figure.ui-richtext-figure-type-video > div, .ui-richtext figure[data-rt-type="video"] > div {
   width: 100%;
 }
 
-.w-richtext figure.w-richtext-align-center {
+.ui-richtext figure.ui-richtext-align-center {
   clear: both;
   margin-left: auto;
   margin-right: auto;
 }
 
-.w-richtext figure.w-richtext-align-center.w-richtext-figure-type-image > div, .w-richtext figure.w-richtext-align-center[data-rt-type="image"] > div {
+.ui-richtext figure.ui-richtext-align-center.ui-richtext-figure-type-image > div, .ui-richtext figure.ui-richtext-align-center[data-rt-type="image"] > div {
   max-width: 100%;
 }
 
-.w-richtext figure.w-richtext-align-normal {
+.ui-richtext figure.ui-richtext-align-normal {
   clear: both;
 }
 
-.w-richtext figure.w-richtext-align-fullwidth {
+.ui-richtext figure.ui-richtext-align-fullwidth {
   text-align: center;
   clear: both;
   width: 100%;
@@ -1854,51 +1772,51 @@ textarea.w-input, textarea.w-select {
   display: block;
 }
 
-.w-richtext figure.w-richtext-align-fullwidth > div {
+.ui-richtext figure.ui-richtext-align-fullwidth > div {
   padding-bottom: inherit;
   display: inline-block;
 }
 
-.w-richtext figure.w-richtext-align-fullwidth > figcaption {
+.ui-richtext figure.ui-richtext-align-fullwidth > figcaption {
   display: block;
 }
 
-.w-richtext figure.w-richtext-align-floatleft {
+.ui-richtext figure.ui-richtext-align-floatleft {
   float: left;
   clear: none;
   margin-right: 15px;
 }
 
-.w-richtext figure.w-richtext-align-floatright {
+.ui-richtext figure.ui-richtext-align-floatright {
   float: right;
   clear: none;
   margin-left: 15px;
 }
 
-.w-nav {
+.ui-nav {
   z-index: 1000;
   background: #ddd;
   position: relative;
 }
 
-.w-nav:before, .w-nav:after {
+.ui-nav:before, .ui-nav:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-nav:after {
+.ui-nav:after {
   clear: both;
 }
 
-.w-nav-brand {
+.ui-nav-brand {
   float: left;
   color: #333;
   text-decoration: none;
   position: relative;
 }
 
-.w-nav-link {
+.ui-nav-link {
   vertical-align: top;
   color: #222;
   text-align: left;
@@ -1910,11 +1828,11 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-nav-link.w--current {
+.ui-nav-link.is-current {
   color: #0082f3;
 }
 
-.w-nav-menu {
+.ui-nav-menu {
   float: right;
   position: relative;
 }
@@ -1931,12 +1849,12 @@ textarea.w-input, textarea.w-select {
   display: block !important;
 }
 
-.w--nav-link-open {
+.is-nav-link-open {
   display: block;
   position: relative;
 }
 
-.w-nav-overlay {
+.ui-nav-overlay {
   width: 100%;
   display: none;
   position: absolute;
@@ -1946,31 +1864,31 @@ textarea.w-input, textarea.w-select {
   overflow: hidden;
 }
 
-.w-nav-overlay [data-nav-menu-open] {
+.ui-nav-overlay [data-nav-menu-open] {
   top: 0;
 }
 
-.w-nav[data-animation="over-left"] .w-nav-overlay {
+.ui-nav[data-animation="over-left"] .ui-nav-overlay {
   width: auto;
 }
 
-.w-nav[data-animation="over-left"] .w-nav-overlay, .w-nav[data-animation="over-left"] [data-nav-menu-open] {
+.ui-nav[data-animation="over-left"] .ui-nav-overlay, .ui-nav[data-animation="over-left"] [data-nav-menu-open] {
   z-index: 1;
   top: 0;
   right: auto;
 }
 
-.w-nav[data-animation="over-right"] .w-nav-overlay {
+.ui-nav[data-animation="over-right"] .ui-nav-overlay {
   width: auto;
 }
 
-.w-nav[data-animation="over-right"] .w-nav-overlay, .w-nav[data-animation="over-right"] [data-nav-menu-open] {
+.ui-nav[data-animation="over-right"] .ui-nav-overlay, .ui-nav[data-animation="over-right"] [data-nav-menu-open] {
   z-index: 1;
   top: 0;
   left: auto;
 }
 
-.w-nav-button {
+.ui-nav-button {
   float: right;
   cursor: pointer;
   -webkit-tap-highlight-color: #0000;
@@ -1983,80 +1901,80 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-nav-button:focus {
+.ui-nav-button:focus {
   outline: 0;
 }
 
-.w-nav-button.w--open {
+.ui-nav-button.is-open {
   color: #fff;
   background-color: #c8c8c8;
 }
 
-.w-nav[data-collapse="all"] .w-nav-menu {
+.ui-nav[data-collapse="all"] .ui-nav-menu {
   display: none;
 }
 
-.w-nav[data-collapse="all"] .w-nav-button, .w--nav-dropdown-open, .w--nav-dropdown-toggle-open {
+.ui-nav[data-collapse="all"] .ui-nav-button, .is-nav-dropdown-open, .is-nav-dropdown-toggle-open {
   display: block;
 }
 
-.w--nav-dropdown-list-open {
+.is-nav-dropdown-list-open {
   position: static;
 }
 
 @media screen and (max-width: 991px) {
-  .w-nav[data-collapse="medium"] .w-nav-menu {
+  .ui-nav[data-collapse="medium"] .ui-nav-menu {
     display: none;
   }
 
-  .w-nav[data-collapse="medium"] .w-nav-button {
+  .ui-nav[data-collapse="medium"] .ui-nav-button {
     display: block;
   }
 }
 
 @media screen and (max-width: 767px) {
-  .w-nav[data-collapse="small"] .w-nav-menu {
+  .ui-nav[data-collapse="small"] .ui-nav-menu {
     display: none;
   }
 
-  .w-nav[data-collapse="small"] .w-nav-button {
+  .ui-nav[data-collapse="small"] .ui-nav-button {
     display: block;
   }
 
-  .w-nav-brand {
+  .ui-nav-brand {
     padding-left: 10px;
   }
 }
 
 @media screen and (max-width: 479px) {
-  .w-nav[data-collapse="tiny"] .w-nav-menu {
+  .ui-nav[data-collapse="tiny"] .ui-nav-menu {
     display: none;
   }
 
-  .w-nav[data-collapse="tiny"] .w-nav-button {
+  .ui-nav[data-collapse="tiny"] .ui-nav-button {
     display: block;
   }
 }
 
-.w-tabs {
+.ui-tabs {
   position: relative;
 }
 
-.w-tabs:before, .w-tabs:after {
+.ui-tabs:before, .ui-tabs:after {
   content: " ";
   grid-area: 1 / 1 / 2 / 2;
   display: table;
 }
 
-.w-tabs:after {
+.ui-tabs:after {
   clear: both;
 }
 
-.w-tab-menu {
+.ui-tab-menu {
   position: relative;
 }
 
-.w-tab-link {
+.ui-tab-link {
   vertical-align: top;
   text-align: left;
   cursor: pointer;
@@ -2068,36 +1986,36 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.w-tab-link.w--current {
+.ui-tab-link.is-current {
   background-color: #c8c8c8;
 }
 
-.w-tab-link:focus {
+.ui-tab-link:focus {
   outline: 0;
 }
 
-.w-tab-content {
+.ui-tab-content {
   display: block;
   position: relative;
   overflow: hidden;
 }
 
-.w-tab-pane {
+.ui-tab-pane {
   display: none;
   position: relative;
 }
 
-.w--tab-active {
+.is-tab-active {
   display: block;
 }
 
 @media screen and (max-width: 479px) {
-  .w-tab-link {
+  .ui-tab-link {
     display: block;
   }
 }
 
-.w-ix-emptyfix:after {
+.ui-ix-emptyfix:after {
   content: "";
 }
 
@@ -2111,20 +2029,20 @@ textarea.w-input, textarea.w-select {
   }
 }
 
-.w-dyn-empty {
+.ui-dyn-empty {
   background-color: #ddd;
   padding: 10px;
 }
 
-.w-dyn-hide, .w-dyn-bind-empty, .w-condition-invisible {
+.ui-dyn-hide, .ui-dyn-bind-empty, .ui-condition-invisible {
   display: none !important;
 }
 
-.wf-layout-layout {
+.ui-layout-layout {
   display: grid;
 }
 
-.w-layout-grid {
+.ui-layout-grid {
   grid-row-gap: 16px;
   grid-column-gap: 16px;
   grid-template-rows: auto auto;
@@ -2159,7 +2077,7 @@ textarea.w-input, textarea.w-select {
   --green--300: #58bd7d;
 }
 
-.w-layout-layout {
+.ui-layout-layout {
   grid-row-gap: 20px;
   grid-column-gap: 20px;
   grid-auto-columns: 1fr;
@@ -2167,34 +2085,34 @@ textarea.w-input, textarea.w-select {
   padding: 20px;
 }
 
-.w-layout-cell {
+.ui-layout-cell {
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
   display: flex;
 }
 
-.w-layout-blockcontainer {
+.ui-layout-blockcontainer {
   max-width: 940px;
   margin-left: auto;
   margin-right: auto;
   display: block;
 }
 
-.w-layout-vflex {
+.ui-layout-vflex {
   flex-direction: column;
   align-items: flex-start;
   display: flex;
 }
 
 @media screen and (max-width: 991px) {
-  .w-layout-blockcontainer {
+  .ui-layout-blockcontainer {
     max-width: 728px;
   }
 }
 
 @media screen and (max-width: 767px) {
-  .w-layout-blockcontainer {
+  .ui-layout-blockcontainer {
     max-width: none;
   }
 }
@@ -2233,7 +2151,7 @@ textarea.w-input, textarea.w-select {
   width: 50%;
   margin-right: 32px;
   padding-top: 20px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.25rem;
   font-weight: 700;
   line-height: 44px;
@@ -2271,7 +2189,7 @@ textarea.w-input, textarea.w-select {
   text-align: left;
   letter-spacing: -.5px;
   width: 56%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -2334,7 +2252,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.04em;
   padding-right: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 200;
   line-height: 48px;
@@ -2344,7 +2262,7 @@ textarea.w-input, textarea.w-select {
   color: #2d2e2e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -2359,7 +2277,7 @@ textarea.w-input, textarea.w-select {
   justify-content: center;
   align-items: center;
   padding: 12px 24px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 600;
   display: flex;
@@ -2464,7 +2382,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h3-2 {
   color: #fff;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 0;
   font-weight: 700;
   line-height: 44px;
@@ -2529,7 +2447,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-semibold {
   color: #fff;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
   line-height: 150%;
@@ -2558,7 +2476,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t3-medium {
   color: #f2f4f8;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 500;
   line-height: 150%;
@@ -2632,7 +2550,7 @@ textarea.w-input, textarea.w-select {
 
 .text {
   color: #fff;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 600;
   line-height: 18px;
@@ -2641,7 +2559,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t3-regular {
   color: #fff;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -2692,7 +2610,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.04em;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 3.5rem;
   font-weight: 700;
   line-height: 64px;
@@ -2703,7 +2621,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.5px;
   width: 650px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
   line-height: 150%;
@@ -2715,7 +2633,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .parent-teacher-organization-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2536177633643a41e89c_Screenshot%202024-02-01%20at%2005.59.30.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-59-30-41e89c.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -2723,29 +2641,29 @@ textarea.w-input, textarea.w-select {
 }
 
 .parent-teacher-organization-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .parent-teacher-organization-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .parent-teacher-organization-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .parent-teacher-organization-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .parent-teacher-organization-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .footer-link, .cookies-links {
@@ -2781,7 +2699,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   letter-spacing: -.04em;
   width: 50%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.25rem;
   font-weight: 700;
   line-height: 44px;
@@ -2855,7 +2773,7 @@ textarea.w-input, textarea.w-select {
   letter-spacing: -.04em;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 28px;
@@ -2868,7 +2786,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t3-regular-2 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -2900,7 +2818,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -2931,7 +2849,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 700;
 }
@@ -2952,7 +2870,7 @@ textarea.w-input, textarea.w-select {
 .nav-link {
   color: #fff;
   padding: 12px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 600;
 }
@@ -2972,12 +2890,12 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.nav-link.black.w--current {
+.nav-link.black.is-current {
   font-size: 12px;
   font-weight: 600;
 }
 
-.nav-link.black.w--current:focus {
+.nav-link.black.is-current:focus {
   color: var(--green--800);
 }
 
@@ -3100,7 +3018,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-2 {
   color: #2d2e2e;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 56px;
@@ -3109,7 +3027,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-8 {
   color: #2d2e2e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -3257,7 +3175,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-2 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -3267,7 +3185,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3299,7 +3217,7 @@ textarea.w-input, textarea.w-select {
   color: var(--green--700);
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -3356,7 +3274,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3367,7 +3285,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3378,7 +3296,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3389,7 +3307,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3400,7 +3318,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3410,7 +3328,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3420,7 +3338,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3441,7 +3359,7 @@ textarea.w-input, textarea.w-select {
   min-width: 200px;
   height: 38px;
   min-height: 100px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 25px;
   font-weight: 600;
   line-height: 25px;
@@ -3494,7 +3412,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.04em;
   width: 100%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 32px;
   font-weight: 700;
   line-height: 40px;
@@ -3558,7 +3476,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-semibold-3 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
   line-height: 150%;
@@ -3567,7 +3485,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-9 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3621,7 +3539,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   letter-spacing: -.04em;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 36px;
   font-weight: 700;
   line-height: 40px;
@@ -3705,7 +3623,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-semibold-4 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 15px;
   font-weight: 600;
   line-height: 150%;
@@ -3737,7 +3655,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3773,7 +3691,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   letter-spacing: -.04em;
   width: 50%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 36px;
   font-weight: 700;
   line-height: 40px;
@@ -3815,7 +3733,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--11 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3842,7 +3760,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-medium-3 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3864,7 +3782,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--12 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
   line-height: 150%;
@@ -3873,7 +3791,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--13 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -3882,7 +3800,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-medium-4 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -3949,7 +3867,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-3 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 35px;
@@ -3998,7 +3916,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   letter-spacing: -.04em;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 36px;
   font-weight: 700;
   line-height: 44px;
@@ -4078,7 +3996,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-10 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -4176,7 +4094,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.005em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 150%;
@@ -4206,7 +4124,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -4235,7 +4153,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
 }
@@ -4273,7 +4191,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.005em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 150%;
@@ -4303,7 +4221,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -4349,7 +4267,7 @@ textarea.w-input, textarea.w-select {
   justify-content: center;
   align-items: center;
   padding: 8px 20px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 700;
   display: flex;
@@ -4364,7 +4282,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -4385,7 +4303,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
 }
@@ -4415,7 +4333,7 @@ textarea.w-input, textarea.w-select {
   color: var(--gray--900);
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -4451,7 +4369,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 3.5rem;
   font-weight: 700;
 }
@@ -4460,7 +4378,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
   line-height: 150%;
@@ -4496,7 +4414,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .photo-part {
-  background-image: url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb16fb1710b359cd60ba47_Screenshot%202024-02-01%20at%2004.58.44.png");
+  background-image: url("/img/screenshot-2024-02-01-at-04-58-44-60ba47.webp");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -4525,7 +4443,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h4 {
   color: #fff;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 35px;
@@ -4535,7 +4453,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   letter-spacing: -.5px;
   width: 70%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: .75rem;
   font-weight: 400;
   line-height: 150%;
@@ -4552,7 +4470,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t1-semibold-7 {
   color: #fff;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: .875rem;
   font-weight: 600;
   line-height: 150%;
@@ -4579,7 +4497,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-semibold-5 {
   color: #006f2a;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   line-height: 150%;
@@ -4683,7 +4601,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 48px;
@@ -4693,7 +4611,7 @@ textarea.w-input, textarea.w-select {
   color: #21272a;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 500;
   line-height: 150%;
@@ -4749,7 +4667,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-4 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 28px;
@@ -4759,7 +4677,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: left;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: .875rem;
   font-weight: 400;
   line-height: 150%;
@@ -4819,7 +4737,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h3-14 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2rem;
   font-weight: 700;
   line-height: 38px;
@@ -4830,7 +4748,7 @@ textarea.w-input, textarea.w-select {
   text-align: justify;
   letter-spacing: -.5px;
   width: 100%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -4878,7 +4796,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-4 {
   color: #fff;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 48px;
@@ -4888,7 +4806,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 500;
   line-height: 150%;
@@ -4937,7 +4855,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-5 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -4957,7 +4875,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -4988,7 +4906,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
 }
@@ -5070,7 +4988,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-medium-8 {
   color: #fff;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -5080,7 +4998,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -5148,7 +5066,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -5158,7 +5076,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
   line-height: 150%;
@@ -5202,7 +5120,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-10 {
   color: #fff;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -5234,7 +5152,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
 }
@@ -5274,7 +5192,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -5285,7 +5203,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
   line-height: 150%;
@@ -5296,7 +5214,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
   line-height: 150%;
@@ -5306,7 +5224,7 @@ textarea.w-input, textarea.w-select {
 .text-black-button {
   color: #fff;
   background-color: #3898ec00;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 700;
 }
@@ -5354,7 +5272,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.04em;
   width: 100%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 3.5rem;
   font-weight: 700;
   line-height: 64px;
@@ -5364,7 +5282,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
   line-height: 150%;
@@ -5442,7 +5360,7 @@ textarea.w-input, textarea.w-select {
 .name-username {
   color: #008d3e;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
   line-height: 35px;
@@ -5452,7 +5370,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 150%;
@@ -5463,14 +5381,14 @@ textarea.w-input, textarea.w-select {
   text-align: left;
   letter-spacing: -.5px;
   max-width: 720px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
 }
 
 .text-block {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
 }
 
@@ -5485,14 +5403,14 @@ textarea.w-input, textarea.w-select {
   color: var(--green--50);
 }
 
-.tab-link-tab-1.w--current {
+.tab-link-tab-1.is-current {
   border-right: 2px solid var(--green--500);
   background-color: var(--green--500);
   color: #fff;
   padding: 12px 28px;
 }
 
-.tab-link-tab-1.w--current:active {
+.tab-link-tab-1.is-current:active {
   color: #fff;
 }
 
@@ -5507,7 +5425,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-2.w--current {
+.tab-link-tab-2.is-current {
   background-color: var(--green--500);
   color: var(--white);
   -webkit-text-stroke-color: var(--white);
@@ -5521,7 +5439,7 @@ textarea.w-input, textarea.w-select {
   position: relative;
 }
 
-.tab-link-tab-3.w--current {
+.tab-link-tab-3.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -5533,7 +5451,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-4.w--current {
+.tab-link-tab-4.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -5543,7 +5461,7 @@ textarea.w-input, textarea.w-select {
   border-right-width: 0;
 }
 
-.tab-link-tab-4.new.w--current {
+.tab-link-tab-4.new.is-current {
   color: var(--white);
 }
 
@@ -5552,7 +5470,7 @@ textarea.w-input, textarea.w-select {
   border-right-width: 0;
 }
 
-.tab-link-tab-4.new-copy.w--current {
+.tab-link-tab-4.new-copy.is-current {
   color: var(--white);
 }
 
@@ -5561,7 +5479,7 @@ textarea.w-input, textarea.w-select {
   border-right-width: 2px;
 }
 
-.tab-link-tab-4.new-copy-copy.w--current {
+.tab-link-tab-4.new-copy-copy.is-current {
   color: var(--white);
 }
 
@@ -5572,7 +5490,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-5.w--current {
+.tab-link-tab-5.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -5583,7 +5501,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-6.w--current {
+.tab-link-tab-6.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -5597,7 +5515,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .text-block-2 {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
 }
 
@@ -5610,7 +5528,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .text-block-3, .text-block-4, .text-block-5, .text-block-6 {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
 }
 
@@ -5759,7 +5677,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   letter-spacing: -.04em;
   width: 200px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -5791,7 +5709,7 @@ textarea.w-input, textarea.w-select {
   color: #121619;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -5853,7 +5771,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-12 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -5929,7 +5847,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-7 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
   line-height: 24px;
@@ -5951,7 +5869,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--18 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -5960,7 +5878,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--19 {
   color: #007f35;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -5969,7 +5887,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--20 {
   color: #007f35;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
   line-height: 150%;
@@ -6032,7 +5950,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h1-6 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 56px;
   font-weight: 700;
   line-height: 64px;
@@ -6042,7 +5960,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 400;
   line-height: 150%;
@@ -6064,7 +5982,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
 }
@@ -6118,7 +6036,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-13 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -6134,7 +6052,7 @@ textarea.w-input, textarea.w-select {
   height: auto;
   padding-bottom: 0;
   padding-left: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 32px;
   font-weight: 700;
   line-height: 38px;
@@ -6150,7 +6068,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .cell-9 {
-  background-image: linear-gradient(#000, #0006 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb34483c4304404d7e105c_Screenshot%202024-02-01%20at%2007.03.47.png");
+  background-image: linear-gradient(#000, #0006 0%), url("/img/screenshot-2024-02-01-at-07-03-47-7e105c.webp");
   background-position: 0 0, 50%;
   background-size: auto, cover;
   border-radius: 12px;
@@ -6159,7 +6077,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .cell-10 {
-  background-image: linear-gradient(#0000001c, #0000007d 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb34a099587000ce8e9320_Screenshot%202024-02-01%20at%2007.05.17.png");
+  background-image: linear-gradient(#0000001c, #0000007d 0%), url("/img/screenshot-2024-02-01-at-07-05-17-8e9320.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -6181,7 +6099,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .cell-11 {
-  background-image: linear-gradient(#000, #121619a6 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb35b730e40b1407e2075a_Screenshot%202024-02-01%20at%2007.09.55.png");
+  background-image: linear-gradient(#000, #121619a6 0%), url("/img/screenshot-2024-02-01-at-07-09-55-e2075a.webp");
   background-position: 0 0, 50%;
   background-size: auto, cover;
   border-radius: 12px;
@@ -6202,7 +6120,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .cell-13 {
-  background-image: linear-gradient(#000, #00000087 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2bff98d355e06cf4f3bb_Screenshot%202024-02-01%20at%2006.28.27.png");
+  background-image: linear-gradient(#000, #00000087 0%), url("/img/screenshot-2024-02-01-at-06-28-27-f4f3bb.webp");
   background-position: 0 0, 50%;
   background-size: auto, cover;
   border-radius: 12px;
@@ -6214,7 +6132,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .cell-16 {
-  background-image: linear-gradient(#000, #0000009c 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb35d3892c942cdc8bc037_Screenshot%202024-02-01%20at%2007.10.22.png");
+  background-image: linear-gradient(#000, #0000009c 0%), url("/img/screenshot-2024-02-01-at-07-10-22-8bc037.webp");
   background-position: 0 0, 50%;
   background-size: auto, cover;
   border-radius: 12px;
@@ -6248,7 +6166,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 32px;
   font-weight: 700;
   line-height: 40px;
@@ -6258,7 +6176,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 13px;
   font-weight: 400;
   line-height: 150%;
@@ -6281,7 +6199,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.005em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 700;
   line-height: 150%;
@@ -6333,7 +6251,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -6343,7 +6261,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -6372,7 +6290,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h4-2 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 24px;
   font-weight: 700;
   line-height: 35px;
@@ -6426,7 +6344,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-16 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -6454,7 +6372,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t1-semibold-9 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -6471,19 +6389,19 @@ textarea.w-input, textarea.w-select {
 }
 
 .text-block-8 {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
 }
 
 .text-block-9 {
   height: 20px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
 }
 
 .tabs-menu-2 {
   border: 2px solid var(--green--500);
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
 }
 
@@ -6552,7 +6470,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-17 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 36px;
   font-weight: 700;
   line-height: 48px;
@@ -6580,7 +6498,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-17 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -6638,7 +6556,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-8 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
   line-height: 24px;
@@ -6679,7 +6597,7 @@ textarea.w-input, textarea.w-select {
 .students-may-wear-julia-green-t-shirts-on-fridays-with-their-ssa-bottoms-standard-school-attire-clothing-may-be-purchased-from-any-retailer-for-families-that-wish-to-purchase-ssa-clothing-with-the-julia-green-crest-you-may-do-so-at-lands-end-and-enter-the-following-school-code-900129818-all-items-in-the-julia-green-lands-end-store-are-ssa-approved-4 {
   color: #000;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -6688,7 +6606,7 @@ textarea.w-input, textarea.w-select {
 .students-may-wear-julia-green-t-shirts-on-fridays-with-their-ssa-bottoms-standard-school-attire-clothing-may-be-purchased-from-any-retailer-for-families-that-wish-to-purchase-ssa-clothing-with-the-julia-green-crest-you-may-do-so-at-lands-end-and-enter-the-following-school-code-900129818-all-items-in-the-julia-green-lands-end-store-are-ssa-approved-5 {
   color: #000;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -6698,7 +6616,7 @@ textarea.w-input, textarea.w-select {
 .students-may-wear-julia-green-t-shirts-on-fridays-with-their-ssa-bottoms-standard-school-attire-clothing-may-be-purchased-from-any-retailer-for-families-that-wish-to-purchase-ssa-clothing-with-the-julia-green-crest-you-may-do-so-at-lands-end-and-enter-the-following-school-code-900129818-all-items-in-the-julia-green-lands-end-store-are-ssa-approved-6 {
   color: #000;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 150%;
@@ -6862,7 +6780,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-18 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -6873,7 +6791,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.5px;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -6895,7 +6813,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
 }
@@ -6977,7 +6895,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -7020,7 +6938,7 @@ textarea.w-input, textarea.w-select {
   color: #006f2a;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -7056,7 +6974,7 @@ textarea.w-input, textarea.w-select {
 .date {
   color: #00a550;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 24px;
   font-weight: 700;
 }
@@ -7064,7 +6982,7 @@ textarea.w-input, textarea.w-select {
 .mon-year {
   color: #00a550;
   letter-spacing: -.4px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 600;
   line-height: 150%;
@@ -7090,7 +7008,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-11 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 28px;
@@ -7109,7 +7027,7 @@ textarea.w-input, textarea.w-select {
   color: #343a3f;
   letter-spacing: -.5px;
   min-width: 450px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 500;
   line-height: 150%;
@@ -7191,7 +7109,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h1-8 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 3.5rem;
   font-weight: 700;
   line-height: 58px;
@@ -7200,7 +7118,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t1-regular-6 {
   color: #222;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 400;
   line-height: 150%;
@@ -7222,7 +7140,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 700;
 }
@@ -7293,7 +7211,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 48px;
@@ -7348,7 +7266,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-12 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -7357,7 +7275,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t3-regular-10 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -7389,7 +7307,7 @@ textarea.w-input, textarea.w-select {
   color: #00a550;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -7447,7 +7365,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h2-21 {
   color: #fff;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 48px;
@@ -7457,7 +7375,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 500;
   line-height: 150%;
@@ -7479,7 +7397,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }
@@ -7544,7 +7462,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 2.625rem;
   font-weight: 700;
   line-height: 48px;
@@ -7555,7 +7473,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.5px;
   width: 80%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.125rem;
   font-weight: 500;
   line-height: 150%;
@@ -7653,7 +7571,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-13 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 32px;
@@ -7662,7 +7580,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t3-regular-11 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: .875rem;
   font-weight: 400;
   line-height: 150%;
@@ -7733,7 +7651,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: .2px;
   width: 64%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 500;
   line-height: 24px;
@@ -7755,7 +7673,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 600;
 }
@@ -7967,7 +7885,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-14 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -8030,7 +7948,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--23 {
   color: #121619;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -8039,7 +7957,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--24 {
   color: #121619;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -8048,7 +7966,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--25 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -8058,7 +7976,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--26 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -8067,7 +7985,7 @@ textarea.w-input, textarea.w-select {
 .h1-headline-sec--27 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -8126,7 +8044,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h1-9 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 56px;
   font-weight: 700;
   line-height: 58px;
@@ -8148,7 +8066,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 700;
 }
@@ -8221,7 +8139,7 @@ textarea.w-input, textarea.w-select {
   display: flex;
 }
 
-.tablink-clubs.w--current {
+.tablink-clubs.is-current {
   background-color: var(--green--500);
   color: #fff;
   height: 44px;
@@ -8275,7 +8193,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: .2px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 3.5rem;
   font-weight: 700;
   line-height: 60px;
@@ -8287,7 +8205,7 @@ textarea.w-input, textarea.w-select {
 
 .headline-privacy {
   background-color: var(--green--400);
-  background-image: linear-gradient(#002a1069, #002a1069), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb28c2cda2eaefd1f4bf52_Screenshot%202024-02-01%20at%2006.14.36.png");
+  background-image: linear-gradient(#002a1069, #002a1069), url("/img/screenshot-2024-02-01-at-06-14-36-f4bf52.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -8304,7 +8222,7 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.link-block-18.w--current {
+.link-block-18.is-current {
   display: none;
 }
 
@@ -8360,7 +8278,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: .2px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 24px;
@@ -8396,7 +8314,7 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
@@ -8488,7 +8406,7 @@ textarea.w-input, textarea.w-select {
 .heading-2 {
   color: #303030;
   text-align: center;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 64px;
   font-weight: 700;
   line-height: 70px;
@@ -8577,7 +8495,7 @@ textarea.w-input, textarea.w-select {
   color: #222;
   text-align: center;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -8633,7 +8551,7 @@ textarea.w-input, textarea.w-select {
   color: #21272a;
   letter-spacing: -.5px;
   width: 190px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 500;
   line-height: 150%;
@@ -8680,7 +8598,7 @@ textarea.w-input, textarea.w-select {
 .new-family-faqs {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -8734,7 +8652,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t1-semibold-10 {
   color: #009946;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -8746,7 +8664,7 @@ textarea.w-input, textarea.w-select {
   letter-spacing: -.5px;
   background-color: #fff;
   padding: 20px 32px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -8816,7 +8734,7 @@ textarea.w-input, textarea.w-select {
   box-shadow: 2px 2px 8px #0000000f;
 }
 
-.dropdown-toggle-2.w--open {
+.dropdown-toggle-2.is-open {
   box-shadow: none;
   border-radius: 0;
 }
@@ -8859,7 +8777,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h1-10 {
   color: #006f2a;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 56px;
   font-weight: 700;
   line-height: 64px;
@@ -8870,7 +8788,7 @@ textarea.w-input, textarea.w-select {
   text-align: center;
   letter-spacing: -.5px;
   align-self: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 400;
   line-height: 150%;
@@ -8972,7 +8890,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-semibold-9 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 600;
   line-height: 150%;
@@ -8981,7 +8899,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-regular-19 {
   color: #008d3e;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
@@ -9040,7 +8958,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t2-medium-11 {
   color: #4d5358;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -9078,7 +8996,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-17 {
   color: #008d3e;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -9100,7 +9018,7 @@ textarea.w-input, textarea.w-select {
   color: #008d3e;
   text-align: center;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -9161,7 +9079,7 @@ textarea.w-input, textarea.w-select {
   text-align: left;
   letter-spacing: -.04em;
   width: 100%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 42px;
   font-weight: 700;
   line-height: 48px;
@@ -9171,7 +9089,7 @@ textarea.w-input, textarea.w-select {
   color: #343a3f;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -9238,7 +9156,7 @@ textarea.w-input, textarea.w-select {
 .body-text-text-t1-semibold-12 {
   color: #009946;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 150%;
@@ -9248,7 +9166,7 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
@@ -9292,7 +9210,7 @@ textarea.w-input, textarea.w-select {
   color: #343a3f;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -9315,7 +9233,7 @@ textarea.w-input, textarea.w-select {
   color: #343a3f;
   text-align: justify;
   letter-spacing: -.5px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 16px;
   font-weight: 500;
   line-height: 150%;
@@ -9422,7 +9340,7 @@ textarea.w-input, textarea.w-select {
   display: none;
 }
 
-.dropdown-list.w--open {
+.dropdown-list.is-open {
   background-color: #fff;
   border: 1px #eef2f7;
   border-radius: 6px;
@@ -9441,7 +9359,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .hero-section-for-qa-page {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb19e3f67961724faf86ab_Screenshot%202024-02-01%20at%2005.11.11.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-11-11-af86ab.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9449,33 +9367,33 @@ textarea.w-input, textarea.w-select {
 }
 
 .hero-section-for-qa-page.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .hero-section-for-qa-page.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .hero-section-for-qa-page.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .hero-section-for-qa-page.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .hero-section-for-qa-page.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .ib-primary-years-programme-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb1a1d1db62d935ed4609c_Screenshot%202024-02-01%20at%2005.12.10.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-12-10-d4609c.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9483,33 +9401,33 @@ textarea.w-input, textarea.w-select {
 }
 
 .ib-primary-years-programme-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .ib-primary-years-programme-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .ib-primary-years-programme-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .ib-primary-years-programme-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .ib-primary-years-programme-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .enrollment-process-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb1cfc81a654a8b397b30d_Screenshot%202024-02-01%20at%2005.24.23.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-24-23-97b30d.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9517,29 +9435,29 @@ textarea.w-input, textarea.w-select {
 }
 
 .enrollment-process-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .enrollment-process-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .enrollment-process-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .enrollment-process-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .enrollment-process-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .library-links {
@@ -9559,7 +9477,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-6-stroke.w--current {
+.tab-link-tab-6-stroke.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -9577,7 +9495,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .julias-families-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2115114f68d1c135945f_Screenshot%202024-02-01%20at%2005.41.53.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-41-53-35945f.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9585,29 +9503,29 @@ textarea.w-input, textarea.w-select {
 }
 
 .julias-families-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .julias-families-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .julias-families-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .julias-families-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .julias-families-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .frame-8862 {
@@ -9657,7 +9575,7 @@ textarea.w-input, textarea.w-select {
 .headlines-title-h5-18 {
   color: #222;
   letter-spacing: -.04em;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 20px;
   font-weight: 700;
   line-height: 35px;
@@ -9679,14 +9597,14 @@ textarea.w-input, textarea.w-select {
   color: #4d5358;
   letter-spacing: -.5px;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
 }
 
 .invest-campaign-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb28c2cda2eaefd1f4bf52_Screenshot%202024-02-01%20at%2006.14.36.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-06-14-36-f4bf52.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9694,33 +9612,33 @@ textarea.w-input, textarea.w-select {
 }
 
 .invest-campaign-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .invest-campaign-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .invest-campaign-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .invest-campaign-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .invest-campaign-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .hero-julia-green-extended-care-jgec {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2bff98d355e06cf4f3bb_Screenshot%202024-02-01%20at%2006.28.27.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-06-28-27-f4f3bb.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9728,66 +9646,66 @@ textarea.w-input, textarea.w-select {
 }
 
 .hero-julia-green-extended-care-jgec.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .hero-julia-green-extended-care-jgec.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .hero-julia-green-extended-care-jgec.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .hero-julia-green-extended-care-jgec.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .hero-julia-green-extended-care-jgec.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .parent-teacher-organization-hero-copy {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2536177633643a41e89c_Screenshot%202024-02-01%20at%2005.59.30.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-05-59-30-41e89c.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
 }
 
 .parent-teacher-organization-hero-copy.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .parent-teacher-organization-hero-copy.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .parent-teacher-organization-hero-copy.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .parent-teacher-organization-hero-copy.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .parent-teacher-organization-hero-copy.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .carline-procedures-hero {
-  background-image: linear-gradient(#000, #0000008f 0%), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65bb2d7e7afdae0724c24642_Screenshot%202024-02-01%20at%2006.34.48.png");
+  background-image: linear-gradient(#000, #0000008f 0%), url("/img/screenshot-2024-02-01-at-06-34-48-c24642.webp");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -9795,29 +9713,29 @@ textarea.w-input, textarea.w-select {
 }
 
 .carline-procedures-hero.hero {
-  background-image: linear-gradient(#00000080, #00000080), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#00000080, #00000080), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
   background-position: 0 0, 0 0;
   background-size: auto, cover;
 }
 
 .carline-procedures-hero.hero.blue-ribbon {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/section-frame-8575.webp");
 }
 
 .carline-procedures-hero.hero.ib-programme {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
   background-position: 0 0, 50%;
 }
 
 .carline-procedures-hero.hero.enrollment-process {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
   flex-direction: column;
   align-items: center;
   display: flex;
 }
 
 .carline-procedures-hero.hero.jgec {
-  background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607a3861f8e16e23a850e3_img.png");
+  background-image: linear-gradient(#0000004d, #0000004d), url("/img/img-a850e3.webp");
 }
 
 .cell-31 {
@@ -9842,7 +9760,7 @@ textarea.w-input, textarea.w-select {
 .nav-link-blac {
   color: #fff;
   padding: 12px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 12px;
   font-weight: 600;
 }
@@ -9862,12 +9780,12 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.nav-link-blac.black.w--current {
+.nav-link-blac.black.is-current {
   font-size: 14px;
   font-weight: 600;
 }
 
-.nav-link-blac.black.w--current:focus {
+.nav-link-blac.black.is-current:focus {
   color: var(--green--800);
 }
 
@@ -9929,7 +9847,7 @@ textarea.w-input, textarea.w-select {
   letter-spacing: -.5px;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 600;
   line-height: 100%;
@@ -10028,7 +9946,7 @@ textarea.w-input, textarea.w-select {
   color: #f5f5f5;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 14px;
   font-weight: 500;
   line-height: 150%;
@@ -10039,7 +9957,7 @@ textarea.w-input, textarea.w-select {
   color: #f5f5f5;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 18px;
   font-weight: 500;
   line-height: 150%;
@@ -10122,7 +10040,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .link-63 {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 600;
   text-decoration: none;
 }
@@ -10153,14 +10071,14 @@ textarea.w-input, textarea.w-select {
 
 .bold-text-10 {
   color: #fff;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 36px;
   line-height: 40px;
 }
 
 .text-block-12 {
   color: #fff;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
 }
 
 .hero-heading-left {
@@ -10193,7 +10111,7 @@ textarea.w-input, textarea.w-select {
 
 .margin-bottom-24px {
   margin-bottom: 24px;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
 }
 
 .button-primary {
@@ -10227,7 +10145,7 @@ textarea.w-input, textarea.w-select {
   background-color: var(--green--500);
   border-radius: 5px;
   width: auto;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-weight: 500;
   display: flex;
   overflow: hidden;
@@ -10281,7 +10199,7 @@ textarea.w-input, textarea.w-select {
   -webkit-text-stroke-color: #333;
 }
 
-.tab-link-tab-6-2.w--current {
+.tab-link-tab-6-2.is-current {
   border-left: 2px solid var(--green--900);
   color: #008d3e;
   text-align: center;
@@ -10292,7 +10210,7 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.tab-link-tab-6-2.w--current:active, .tab-link-tab-6-2.w--current:focus {
+.tab-link-tab-6-2.is-current:active, .tab-link-tab-6-2.is-current:focus {
   color: #fff;
   background-color: #00a650;
 }
@@ -10309,7 +10227,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-5-copy.w--current {
+.tab-link-tab-5-copy.is-current {
   background-color: var(--green--500);
   color: var(--white);
 }
@@ -10321,7 +10239,7 @@ textarea.w-input, textarea.w-select {
   padding: 12px 20px;
 }
 
-.tab-link-tab-2-copy.w--current {
+.tab-link-tab-2-copy.is-current {
   background-color: var(--green--500);
   color: var(--white);
   -webkit-text-stroke-color: var(--white);
@@ -10336,7 +10254,7 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.tab-link-library.w--current {
+.tab-link-library.is-current {
   padding: 12px 20px;
 }
 
@@ -10364,7 +10282,7 @@ textarea.w-input, textarea.w-select {
 }
 
 .heading-3, .text-block-18, .text-block-19, .text-block-20, .text-block-21, .text-block-22, .text-block-23 {
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
 }
 
 .image-12 {
@@ -10380,7 +10298,7 @@ textarea.w-input, textarea.w-select {
   text-align: left;
   letter-spacing: -.5px;
   width: 56%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -10399,7 +10317,7 @@ textarea.w-input, textarea.w-select {
   text-align: left;
   letter-spacing: -.5px;
   width: 56%;
-  font-family: Montserrat, sans-serif;
+  font-family: Montserrat, 'Montserrat Fallback', sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 150%;
@@ -10554,7 +10472,7 @@ textarea.w-input, textarea.w-select {
   color: #1a1b1fbf;
 }
 
-.nav-link-2:focus-visible, .nav-link-2[data-wf-focus-visible] {
+.nav-link-2:focus-visible, .nav-link-2[data-focus-visible] {
   outline-offset: 0px;
   color: #0050bd;
   border-radius: 4px;
@@ -10577,7 +10495,7 @@ textarea.w-input, textarea.w-select {
   color: #1a1b1fbf;
 }
 
-.nav-dropdown-toggle:focus-visible, .nav-dropdown-toggle[data-wf-focus-visible] {
+.nav-dropdown-toggle:focus-visible, .nav-dropdown-toggle[data-focus-visible] {
   outline-offset: 0px;
   color: #0050bd;
   border-radius: 5px;
@@ -10593,7 +10511,7 @@ textarea.w-input, textarea.w-select {
   border-radius: 12px;
 }
 
-.nav-dropdown-list.w--open {
+.nav-dropdown-list.is-open {
   padding-top: 10px;
   padding-bottom: 10px;
 }
@@ -10604,7 +10522,7 @@ textarea.w-input, textarea.w-select {
   font-size: 14px;
 }
 
-.nav-dropdown-link:focus-visible, .nav-dropdown-link[data-wf-focus-visible] {
+.nav-dropdown-link:focus-visible, .nav-dropdown-link[data-focus-visible] {
   outline-offset: 0px;
   color: #0050bd;
   border-radius: 5px;
@@ -10753,7 +10671,7 @@ textarea.w-input, textarea.w-select {
   color: #1a1b1fcc;
 }
 
-.gallery-link.w--current {
+.gallery-link.is-current {
   font-weight: 600;
 }
 
@@ -11078,7 +10996,7 @@ textarea.w-input, textarea.w-select {
     color: var(--black);
   }
 
-  .nav-link.black.is-dropdown.w--current {
+  .nav-link.black.is-dropdown.is-current {
     font-size: 14px;
   }
 
@@ -11272,7 +11190,7 @@ textarea.w-input, textarea.w-select {
     font-size: 15px;
   }
 
-  .dropdown-list.w--open {
+  .dropdown-list.is-open {
     border-style: none;
   }
 
@@ -11296,7 +11214,7 @@ textarea.w-input, textarea.w-select {
     color: var(--black);
   }
 
-  .nav-link-blac.black.is-dropdown.w--current {
+  .nav-link-blac.black.is-dropdown.is-current {
     font-size: 14px;
   }
 
@@ -11304,7 +11222,7 @@ textarea.w-input, textarea.w-select {
     padding: 12px 20px;
   }
 
-  .tab-link-library.w--current {
+  .tab-link-library.is-current {
     opacity: 1;
     background-color: #ddd0;
   }
@@ -11971,12 +11889,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .parent-teacher-organization-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .parent-teacher-organization-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -12060,7 +11978,7 @@ textarea.w-input, textarea.w-select {
     margin-right: 20px;
   }
 
-  .menu-button.w--open {
+  .menu-button.is-open {
     background-color: #ffffff1a;
     border-radius: 8px;
   }
@@ -12475,7 +12393,7 @@ textarea.w-input, textarea.w-select {
     align-items: center;
   }
 
-  .tab-link-tab-1.w--current, .tab-link-tab-2, .tab-link-tab-3, .tab-link-tab-4, .tab-link-tab-5, .tab-link-tab-6 {
+  .tab-link-tab-1.is-current, .tab-link-tab-2, .tab-link-tab-3, .tab-link-tab-4, .tab-link-tab-5, .tab-link-tab-6 {
     padding-left: 20px;
     padding-right: 20px;
   }
@@ -12934,12 +12852,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .hero-section-for-qa-page.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .hero-section-for-qa-page.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -12948,12 +12866,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .ib-primary-years-programme-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .ib-primary-years-programme-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -12962,12 +12880,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .enrollment-process-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .enrollment-process-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -12986,12 +12904,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .julias-families-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .julias-families-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -13000,12 +12918,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .invest-campaign-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .invest-campaign-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -13014,12 +12932,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .hero-julia-green-extended-care-jgec.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .hero-julia-green-extended-care-jgec.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -13028,12 +12946,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .parent-teacher-organization-hero-copy.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .parent-teacher-organization-hero-copy.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -13042,12 +12960,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .carline-procedures-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-size: auto, cover;
   }
 
   .carline-procedures-hero.hero.enrollment-process {
-    background-image: linear-gradient(#0000004d, #0000004d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6571d64256cb974992abe3fb_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000004d, #0000004d), url("/img/pexels-andrea-piacquadio-3755511-1-abe3fb.webp");
     background-size: auto, cover;
   }
 
@@ -13180,7 +13098,7 @@ textarea.w-input, textarea.w-select {
     padding-right: 5px;
   }
 
-  .nav-dropdown-list.shadow-three.w--open {
+  .nav-dropdown-list.shadow-three.is-open {
     position: absolute;
   }
 
@@ -13193,7 +13111,7 @@ textarea.w-input, textarea.w-select {
     padding: 12px;
   }
 
-  .menu-button-2.w--open {
+  .menu-button-2.is-open {
     color: #fff;
     background-color: #a6b1bf;
   }
@@ -13428,12 +13346,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .parent-teacher-organization-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .parent-teacher-organization-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
@@ -13476,7 +13394,7 @@ textarea.w-input, textarea.w-select {
     margin-right: 8px;
   }
 
-  .brand.w--current {
+  .brand.is-current {
     padding-left: 0;
   }
 
@@ -13898,7 +13816,7 @@ textarea.w-input, textarea.w-select {
     align-items: center;
   }
 
-  .tab-link-tab-1.w--current, .tab-link-tab-4, .tab-link-tab-5 {
+  .tab-link-tab-1.is-current, .tab-link-tab-4, .tab-link-tab-5 {
     border-right-width: 0;
   }
 
@@ -14269,36 +14187,36 @@ textarea.w-input, textarea.w-select {
   }
 
   .hero-section-for-qa-page.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .hero-section-for-qa-page.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .ib-primary-years-programme-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .ib-primary-years-programme-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .enrollment-process-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .enrollment-process-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
@@ -14311,60 +14229,60 @@ textarea.w-input, textarea.w-select {
   }
 
   .julias-families-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .julias-families-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .invest-campaign-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .invest-campaign-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .hero-julia-green-extended-care-jgec.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .hero-julia-green-extended-care-jgec.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .parent-teacher-organization-hero-copy.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .parent-teacher-organization-hero-copy.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
   }
 
   .carline-procedures-hero.hero {
-    background-image: linear-gradient(#0000007d, #0000007d), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#0000007d, #0000007d), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .carline-procedures-hero.hero.blue-ribbon {
-    background-image: linear-gradient(#0000, #0000), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65607dbcd60a6291d316a840_%5BSECTION%5D--Frame-8575.png");
+    background-image: linear-gradient(#0000, #0000), url("/img/section-frame-8575.webp");
     background-position: 0 0, 50%;
     background-repeat: repeat, no-repeat;
     background-size: auto, cover;
@@ -14445,7 +14363,7 @@ textarea.w-input, textarea.w-select {
     box-shadow: 0 8px 50px #0000000d;
   }
 
-  .nav-dropdown-list.shadow-three.w--open {
+  .nav-dropdown-list.shadow-three.is-open {
     position: relative;
   }
 
@@ -14693,12 +14611,12 @@ textarea.w-input, textarea.w-select {
   }
 
   .parent-teacher-organization-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .parent-teacher-organization-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
@@ -14814,7 +14732,7 @@ textarea.w-input, textarea.w-select {
     display: none;
   }
 
-  .brand.w--current {
+  .brand.is-current {
     object-fit: fill;
     padding-left: 0;
     display: block;
@@ -15813,7 +15731,7 @@ textarea.w-input, textarea.w-select {
     overflow: visible;
   }
 
-  .tablink-clubs, .tablink-clubs.w--current {
+  .tablink-clubs, .tablink-clubs.is-current {
     border-right-width: 0;
     width: 100%;
   }
@@ -16026,32 +15944,32 @@ textarea.w-input, textarea.w-select {
   }
 
   .hero-section-for-qa-page.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .hero-section-for-qa-page.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .ib-primary-years-programme-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .ib-primary-years-programme-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .enrollment-process-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .enrollment-process-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
@@ -16060,57 +15978,57 @@ textarea.w-input, textarea.w-select {
   }
 
   .julias-families-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .julias-families-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .invest-campaign-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .invest-campaign-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .hero-julia-green-extended-care-jgec.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .hero-julia-green-extended-care-jgec.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .parent-teacher-organization-hero-copy.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .parent-teacher-organization-hero-copy.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .carline-procedures-hero.hero {
-    background-image: linear-gradient(#00000061, #00000061), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/656085762d6c5986c948e999_pexels-andrea-piacquadio-3755511%201.jpg");
+    background-image: linear-gradient(#00000061, #00000061), url("/img/pexels-andrea-piacquadio-3755511-1.webp");
     background-size: auto, auto 100%;
   }
 
   .carline-procedures-hero.hero.ib-programme {
-    background-image: linear-gradient(to bottom, null, null), url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/6572b13e9b1da4fd89cdc83b_pexels-andrea-piacquadio-3755511%203.jpg");
+    background-image: linear-gradient(to bottom, null, null), url("/img/pexels-andrea-piacquadio-3755511-3.webp");
     background-position: 0 0, 50%;
   }
 
   .image_arrow {
-    background-image: url("https://cdn.prod.website-files.com/65605c6773650afd9e18c7a5/65b3d0dd31439be25326a22f_Vectors-Wrapper.svg");
+    background-image: url("/img/vectors-wrapper-26a22f.svg");
     background-position: 50%;
     background-size: contain;
     width: 1.4rem;
@@ -16143,7 +16061,7 @@ textarea.w-input, textarea.w-select {
     font-size: 12px;
   }
 
-  .primary-button-9.w--current {
+  .primary-button-9.is-current {
     width: 211px;
     padding: 12px 24px;
   }
@@ -16170,7 +16088,7 @@ textarea.w-input, textarea.w-select {
     font-size: 14px;
   }
 
-  .brand-2.w--current {
+  .brand-2.is-current {
     display: flex;
   }
 
@@ -16279,233 +16197,233 @@ textarea.w-input, textarea.w-select {
   }
 }
 
-#w-node-_90701492-ede3-5ffb-9805-5af213a04934-9e18c7a9 {
+#g-4073c5 {
   grid-template-rows: auto;
   grid-template-columns: 1fr .75fr;
 }
 
-#w-node-_4d4102b6-114b-ef3e-d086-3e8daadaee94-9e18c7a9 {
+#g-e1f246 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_5cd30dae-4e96-2f38-f9b5-9eb7ab709add-9e18c7a9 {
+#g-0d8637 {
   grid-template-rows: auto auto;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
 }
 
-#w-node-_8dfd1a7c-4401-ffdc-87d4-0d44ec303ec3-9e18c7a9, #w-node-_1d828181-507d-f629-22ab-9e8687d1ba05-9e18c7a9, #w-node-a00c05c9-5b56-cbc8-c0f0-39da656a5e34-9e18c7a9 {
+#g-362fa1, #g-34f05e, #g-4eac4e {
   grid-column: span 2 / span 2;
 }
 
-#w-node-_8a67ad65-c788-5e15-aa57-cd5d82be360d-9e18c7a9, #w-node-_7643a3fb-0ae2-e77f-53fc-6400998e5618-9e18c7a9 {
+#g-08961a, #g-48c45d {
   grid-column: span 3 / span 3;
 }
 
-#w-node-_3915d930-c203-b4fe-b263-18d87d9b484d-738cafab {
+#g-f4460b {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_0f6f1f46-b5db-f0f2-e9bc-cb86eb6077b2-738cafab {
+#g-63b56c {
   grid-template-rows: auto auto auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_89fe3edc-4419-dab2-37db-e38dc6d257f4-738cafab {
+#g-c889aa {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_82464531-e249-3366-5a1a-dac76a560e8b-738cafab {
+#g-c41331 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr 1fr;
 }
 
-#w-node-f9ff42ee-cd3a-889a-455e-eceed3f5a91d-738cafab {
+#g-10f264 {
   grid-template-rows: auto;
   grid-template-columns: 2fr 1fr;
 }
 
-#w-node-_7849d568-caf1-2c8f-2aca-af9e299acaa6-738cafab, #w-node-_77fa9262-d864-81b6-3da0-ef69409ae422-738cafab {
+#g-6c90c2, #g-ea0201 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_7849d568-caf1-2c8f-2aca-af9e299acad0-738cafab {
+#g-683ae9 {
   grid-template-rows: auto;
   grid-template-columns: .25fr .75fr;
 }
 
-#w-node-_7ee7be4e-075b-6f3c-0f12-fce124d07804-b04543d0 {
+#g-17ceaa {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-fd4e7dfe-d63b-c59f-a11e-184d2176b5da-b04543d0 {
+#g-7e49c1 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1.5fr 1fr;
 }
 
-#w-node-_854205b2-cdd6-2614-172e-d827a2a11d35-b04543d0 {
+#g-717c6e {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_6adb5f29-cfea-31d3-bbe1-129204cec63d-d16148f5 {
+#g-0d48ab {
   grid-template-rows: auto auto;
   grid-template-columns: 1fr 1fr 1fr;
 }
 
-#w-node-af4017bc-3b41-615b-5257-9fea569af3f5-d16148f5, #w-node-c2d982f7-2270-1fb2-8cb0-ba4a8a620701-d16148f5 {
+#g-607de8, #g-a646a2 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-ac631c0d-8861-c94f-7878-761bfcd86e86-d16148f5 {
+#g-dda61c {
   grid-template-rows: auto;
   grid-template-columns: .75fr 1fr;
 }
 
-#w-node-_9b3e11f5-d2c9-fe14-32b5-3d8b88f361bf-d16148f5, #w-node-f4df8906-0416-4c2a-2aa3-708533269fc2-d16148f5 {
+#g-d45c73, #g-a8093f {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_3c5e9e3b-f0b0-c279-0770-39dca3135200-d16148f5 {
+#g-cc4dc7 {
   grid-template-rows: auto;
   grid-template-columns: 1fr;
 }
 
-#w-node-_9dc54327-934b-47fa-063f-7049dcdbc9cd-d16148f5 {
+#g-b234d4 {
   grid-template-rows: auto;
   grid-template-columns: 60% 1fr;
 }
 
-#w-node-e7e31840-f90f-ed6e-d82d-0be688b54296-d16148f5 {
+#g-909500 {
   grid-template-rows: auto;
   grid-template-columns: 60% 1.25fr;
 }
 
-#w-node-_3009c644-67e0-22c5-1b63-59ff5bc6327f-d16148f5 {
+#g-f97142 {
   grid-template-rows: auto;
   grid-template-columns: 60% 1fr;
 }
 
-#w-node-cf00f752-94e0-b045-629b-db7e24ff8d62-34e7eec3, #w-node-_0f056af0-b294-321d-55cb-e6beb0914d30-34e7eec3 {
+#g-e5384e, #g-95c410 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-_1466b625-d04d-6f50-54dc-f2cebf1323f2-a7f3deb8 {
+#g-cb3d02 {
   grid-template-rows: auto auto auto auto auto auto;
   grid-template-columns: 1fr 1fr;
 }
 
-#w-node-ca802a44-3ba4-9a70-85c1-4bbd48a66a26-a7f3deb8, #w-node-d124be05-eacb-4bbc-4484-4f745bca02f1-987de68a, #w-node-d07a9d64-403c-2016-8598-b73ab3c89824-a5601d17, #w-node-d07a9d64-403c-2016-8598-b73ab3c89824-90600f37 {
+#g-b21578, #g-3e1f58, #g-73c6e8, #g-d61cd1 {
   grid-template-rows: auto;
   grid-template-columns: 1fr 1fr;
 }
 
 @media screen and (min-width: 1920px) {
-  #w-node-_90701492-ede3-5ffb-9805-5af213a04934-9e18c7a9 {
+  #g-4073c5 {
     grid-template-rows: auto;
     grid-template-columns: 1fr .75fr;
   }
 }
 
 @media screen and (min-width: 1440px) {
-  #w-node-_90701492-ede3-5ffb-9805-5af213a04934-9e18c7a9 {
+  #g-4073c5 {
     grid-template-rows: auto;
     grid-template-columns: 1fr .75fr;
   }
 
-  #w-node-ac631c0d-8861-c94f-7878-761bfcd86e86-d16148f5 {
+  #g-dda61c {
     grid-template-rows: auto;
     grid-template-columns: .5fr 1fr;
   }
 }
 
 @media screen and (max-width: 991px) {
-  #w-node-_90701492-ede3-5ffb-9805-5af213a04934-9e18c7a9 {
+  #g-4073c5 {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-_5cd30dae-4e96-2f38-f9b5-9eb7ab709add-9e18c7a9 {
+  #g-0d8637 {
     grid-template-rows: auto auto;
     grid-template-columns: 1fr 1fr;
   }
 
-  #w-node-_8dfd1a7c-4401-ffdc-87d4-0d44ec303ec3-9e18c7a9, #w-node-_1d828181-507d-f629-22ab-9e8687d1ba05-9e18c7a9, #w-node-a00c05c9-5b56-cbc8-c0f0-39da656a5e34-9e18c7a9, #w-node-_8a67ad65-c788-5e15-aa57-cd5d82be360d-9e18c7a9, #w-node-_7643a3fb-0ae2-e77f-53fc-6400998e5618-9e18c7a9 {
+  #g-362fa1, #g-34f05e, #g-4eac4e, #g-08961a, #g-48c45d {
     grid-column: span 2 / span 2;
   }
 
-  #w-node-_3915d930-c203-b4fe-b263-18d87d9b484d-738cafab {
+  #g-f4460b {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-_0f6f1f46-b5db-f0f2-e9bc-cb86eb6077b2-738cafab, #w-node-_89fe3edc-4419-dab2-37db-e38dc6d257f4-738cafab, #w-node-_82464531-e249-3366-5a1a-dac76a560e8b-738cafab, #w-node-f9ff42ee-cd3a-889a-455e-eceed3f5a91d-738cafab, #w-node-_7849d568-caf1-2c8f-2aca-af9e299acaa6-738cafab, #w-node-_77fa9262-d864-81b6-3da0-ef69409ae422-738cafab, #w-node-_7849d568-caf1-2c8f-2aca-af9e299acad0-738cafab {
+  #g-63b56c, #g-c889aa, #g-c41331, #g-10f264, #g-6c90c2, #g-ea0201, #g-683ae9 {
     grid-template-rows: auto auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-_6adb5f29-cfea-31d3-bbe1-129204cec63d-d16148f5 {
+  #g-0d48ab {
     grid-template-rows: auto auto;
     grid-template-columns: 1fr 1fr;
   }
 
-  #w-node-c2d982f7-2270-1fb2-8cb0-ba4a8a620701-d16148f5 {
+  #g-a646a2 {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-ac631c0d-8861-c94f-7878-761bfcd86e86-d16148f5 {
+  #g-dda61c {
     grid-template-rows: auto;
     grid-template-columns: 1.75fr;
   }
 
-  #w-node-_9b3e11f5-d2c9-fe14-32b5-3d8b88f361bf-d16148f5, #w-node-f4df8906-0416-4c2a-2aa3-708533269fc2-d16148f5 {
+  #g-d45c73, #g-a8093f {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-_9dc54327-934b-47fa-063f-7049dcdbc9cd-d16148f5, #w-node-e7e31840-f90f-ed6e-d82d-0be688b54296-d16148f5, #w-node-_3009c644-67e0-22c5-1b63-59ff5bc6327f-d16148f5 {
+  #g-b234d4, #g-909500, #g-f97142 {
     grid-template-rows: auto;
     grid-template-columns: 60%;
   }
 
-  #w-node-_1466b625-d04d-6f50-54dc-f2cebf1323f2-a7f3deb8 {
+  #g-cb3d02 {
     grid-template-rows: auto auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-ca802a44-3ba4-9a70-85c1-4bbd48a66a26-a7f3deb8, #w-node-d124be05-eacb-4bbc-4484-4f745bca02f1-987de68a, #w-node-d07a9d64-403c-2016-8598-b73ab3c89824-a5601d17, #w-node-d07a9d64-403c-2016-8598-b73ab3c89824-90600f37 {
+  #g-b21578, #g-3e1f58, #g-73c6e8, #g-d61cd1 {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 }
 
 @media screen and (max-width: 767px) {
-  #w-node-_90701492-ede3-5ffb-9805-5af213a04934-9e18c7a9, #w-node-_4d4102b6-114b-ef3e-d086-3e8daadaee94-9e18c7a9, #w-node-_7ee7be4e-075b-6f3c-0f12-fce124d07804-b04543d0, #w-node-fd4e7dfe-d63b-c59f-a11e-184d2176b5da-b04543d0, #w-node-_854205b2-cdd6-2614-172e-d827a2a11d35-b04543d0 {
+  #g-4073c5, #g-e1f246, #g-17ceaa, #g-7e49c1, #g-717c6e {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-_6adb5f29-cfea-31d3-bbe1-129204cec63d-d16148f5 {
+  #g-0d48ab {
     grid-template-rows: auto auto;
     grid-template-columns: 1fr;
   }
 
-  #w-node-af4017bc-3b41-615b-5257-9fea569af3f5-d16148f5, #w-node-cf00f752-94e0-b045-629b-db7e24ff8d62-34e7eec3, #w-node-_0f056af0-b294-321d-55cb-e6beb0914d30-34e7eec3, #w-node-ca802a44-3ba4-9a70-85c1-4bbd48a66a26-a7f3deb8 {
+  #g-607de8, #g-e5384e, #g-95c410, #g-b21578 {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }
 }
 
 @media screen and (max-width: 479px) {
-  #w-node-cf00f752-94e0-b045-629b-db7e24ff8d62-34e7eec3, #w-node-_0f056af0-b294-321d-55cb-e6beb0914d30-34e7eec3 {
+  #g-e5384e, #g-95c410 {
     grid-template-rows: auto;
     grid-template-columns: 1fr;
   }

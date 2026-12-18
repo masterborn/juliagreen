@@ -1,6 +1,6 @@
-/* Additions on top of the Webflow stylesheet. Loaded after webflow.css. */
+/* Site-wide additions, loaded after base.css. */
 
-/* Self-hosted Montserrat (Webflow loaded it from Google Fonts via webfont.js). */
+/* Self-hosted Montserrat (variable font). */
 @font-face {
   font-family: 'Montserrat';
   font-style: normal;
@@ -38,25 +38,25 @@
   size-adjust: 112.83%;
 }
 
-/* Images that only had a width in Webflow got a height attribute (no CLS); keep them aspect-driven. */
+/* Images with a width attribute and a generated height (no CLS): keep them aspect-driven. */
 :where(img[data-auto-h]) {
   height: auto;
 }
 
-/* FAQ accordion initial state (was applied by Webflow IX2 on load). */
+/* FAQ accordion: collapsed by default. */
 .faq_accordin-item-content {
   height: 0;
 }
 .faq_accordin-item-trigger {
   cursor: pointer;
 }
-.faq_accordin-item-trigger.is-open .faq_accordin-button {
+.faq_accordin-item-trigger.is-expanded .faq_accordin-button {
   background-color: rgb(0, 165, 80);
 }
-.faq_accordin-item-trigger.is-open .image-plus-icon {
+.faq_accordin-item-trigger.is-expanded .image-plus-icon {
   display: none;
 }
-.faq_accordin-item-trigger.is-open .image-minus-icon {
+.faq_accordin-item-trigger.is-expanded .image-minus-icon {
   display: block;
 }
 

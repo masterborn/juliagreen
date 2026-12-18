@@ -1,5 +1,5 @@
 ---
-import '../styles/webflow.css';
+import '../styles/base.css';
 import '../styles/site.css';
 import fontLatin from '@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2?url';
 import { site } from '../data/seo';
@@ -70,7 +70,7 @@ const jsonLd =
     <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>
       !(function (o, c) {
-        var n = c.documentElement, t = ' w-mod-';
+        var n = c.documentElement, t = ' ui-mod-';
         n.className += t + 'js';
         ('ontouchstart' in o || (o.DocumentTouch && c instanceof DocumentTouch)) && (n.className += t + 'touch');
       })(window, document);

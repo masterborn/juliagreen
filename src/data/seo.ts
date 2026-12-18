@@ -4,8 +4,7 @@ export const site = {
   ogImage: '/og-image.jpg',
 };
 
-// Titles are the ones set in Webflow (only the obviously wrong "IB Primary Years Programme"
-// on /enrollment-process was fixed). Descriptions are new: Webflow had none.
+// Page titles (shown in the browser tab and in Google) and meta descriptions.
 export const pages: Record<string, { title: string; description: string }> = {
   '/': {
     title: 'Julia Green Elementary School | Nashville, TN',
