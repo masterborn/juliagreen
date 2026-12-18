@@ -323,3 +323,37 @@ document.querySelectorAll<HTMLElement>('.ui-video[data-video]').forEach((box) =>
     box.replaceChildren(iframe);
   });
 });
+
+/* ---------------- Scroll reveal ---------------- */
+// Sections fade and rise in as they enter the viewport, their blocks one after another.
+// Principles (Emil Kowalski): only opacity + translate, a strong ease-out, short distance,
+// short stagger, each element once, nothing at all for prefers-reduced-motion.
+// Blocks are marked with data-reveal at build time (scripts/postbuild.mjs).
+const EASE_OUT_STRONG = 'cubic-bezier(0.23, 1, 0.32, 1)';
+if (document.documentElement.classList.contains('reveal-on')) {
+  (window as unknown as { __reveal: boolean }).__reveal = true;
+  const STEP = 60; // ms between blocks revealed together
+  const MAX_STEPS = 8;
+  const io = new IntersectionObserver(
+    (entries) => {
+      const shown = entries
+        .filter((e) => e.isIntersecting)
+        .map((e) => ({ el: e.target as HTMLElement, r: e.boundingClientRect }))
+        // reading order: top to bottom, then left to right
+        .sort((a, b) => (Math.abs(a.r.top - b.r.top) > 8 ? a.r.top - b.r.top : a.r.left - b.r.left));
+      shown.forEach(({ el }, i) => {
+        io.unobserve(el);
+        const delay = Math.min(i, MAX_STEPS) * STEP;
+        // One keyframe: the end state is implicit, i.e. the element's own style. Nothing is read
+        // back (no forced style recalculation), and the element keeps its own opacity/transform.
+        el.removeAttribute('data-reveal');
+        el.animate(
+          [{ opacity: 0, translate: '0 12px', offset: 0 }],
+          { duration: 560, delay, easing: EASE_OUT_STRONG, fill: 'backwards' },
+        );
+      });
+    },
+    { rootMargin: '0px 0px -6% 0px', threshold: 0 },
+  );
+  document.querySelectorAll("[data-reveal='']").forEach((el) => io.observe(el));
+}

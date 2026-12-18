@@ -4,14 +4,14 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://www.juliagreen.org',
-  // Same URLs as the Webflow site: /about-our-school (no trailing slash)
+  // Clean URLs: /about-our-school (no trailing slash)
   trailingSlash: 'never',
   build: {
     format: 'file',
-    // scripts/postbuild.mjs purges the Webflow stylesheet per page and inlines it
+    // scripts/postbuild.mjs purges the base stylesheet per page and inlines it
     inlineStylesheets: 'never',
   },
-  // Webflow markup is already minified and relies on single-space text nodes (e.g. "Made with ❤ by")
+  // The markup is already compact and relies on single-space text nodes (e.g. "Made with ❤ by")
   compressHTML: false,
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
 });

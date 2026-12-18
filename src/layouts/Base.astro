@@ -73,6 +73,12 @@ const jsonLd =
         var n = c.documentElement, t = ' ui-mod-';
         n.className += t + 'js';
         ('ontouchstart' in o || (o.DocumentTouch && c instanceof DocumentTouch)) && (n.className += t + 'touch');
+        // Scroll reveal: hide marked blocks until site.ts fades them in. Never for reduced motion,
+        // and never stuck hidden: if the script hasn't started within 3 s, show everything.
+        if ('IntersectionObserver' in o && !o.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          n.classList.add('reveal-on');
+          setTimeout(function () { o.__reveal || n.classList.remove('reveal-on'); }, 3000);
+        }
       })(window, document);
     </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

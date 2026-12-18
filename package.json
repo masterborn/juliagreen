@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/postbuild.mjs",
-    "preview": "astro preview",
-    "import:webflow": "node scripts/import-webflow.mjs"
+    "preview": "astro preview"
   },
   "dependencies": {
     "@fontsource-variable/montserrat": "^5.3.1",
@@ -17,9 +16,9 @@
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.8",
     "cheerio": "^1.2.0",
-    "pixelmatch": "^8.0.0",
-    "playwright": "^1.66.0",
-    "pngjs": "^7.0.0",
     "purgecss": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

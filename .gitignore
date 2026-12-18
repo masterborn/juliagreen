@@ -5,6 +5,5 @@ dist/
 .env.*
 !.env.example
 .DS_Store
-webflow-source/.cache/
 .verify/
 .migration/
